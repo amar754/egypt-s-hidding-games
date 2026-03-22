@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="en" id="gold">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Cairo </title>
+  <!-- reset file -->
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- Render All Elements Normally  -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css File -->
+  <link rel="stylesheet" href="css/Cities.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous">
+</head>
+<body>
+  <!-- Start Header -->
+  <header>
+    <div class="container">
+      <a>
+        <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px" >
+      </a>
+      <nav class="gold">
+        <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+        <ul id="menu-list">
+          <li><a href="index.html" >Home</a></li> 
+          <!-- Start Mega Menu -->
+          <li class="dropdown">
+            <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+            <div class="dropdown-content">
+              <a href="Giza.html">Giza</a>
+              <a href="Alex.html">Alexandria</a>
+              <a href="luxor.html">Luxor </a>
+              <a href="aswan.html">Aswan</a>
+              <a href="Hurghada1.html">Hurghada</a>
+              <a href="MarsaAlam.html">Marsa Alam</a>
+              <a href="sinai.html">sinai</a>
+              <a href="Fayoum.html">Fayoum</a>
+              <a href="Matrouh.html">Marsa Matrouh </a>
+              <a href="Beheira.html">Beheira </a>
+              <a href="Qena.html">Qena </a>
+              <a href="Assiut.html">Assiut </a>
+              <a href="Sohag.html">Sohag </a>
+              <a href="NewValley.html">New valley</a>
+              <a href="minya.html">Minya </a>
+            </div>
+          </li>
+          <!-- End Mega Menu -->
+          <li><a class="active" href="#">Cairo</a></li> 
+          <!-- Start Drop Menu -->
+          <li class="dropdown">
+            <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+            <div class="dropdown-content">
+              <a href="#ga">Gayer Anderson Museum</a>
+              <a href="#np">Nile Palace Museum</a>
+              <a href="#bp">Baron's Palace</a>
+              <a href="#sp">Sakakini Palace</a>
+              <a href="#mh">The Mosque of Al-Hakim</a>
+              <a href="#cg">Church of St. George</a>
+              <a href="#wd">Wadi Degla Protectorate</a>
+              <a href="#ff">Fossil Forest</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <img src="photos/moon1.png" id="icon">
+    </div>
+  </header>
+  <div id="cairo-landing" class="landing"  >
+    <div class="overlay">
+      <div class="text-landing">
+        <div class="content">
+          <h2> WELCOME TO CAIRO </h2>
+          <p> Cairo is one of the most tourist-attractive regions in Egypt, as it encompasses the urban and cultural capital
+            of Egypt and a large array of important tourist attractions, along with a wide range of cultural and entertainment events.
+          </p>
+        </div>
+      </div> 
+    </div>
+  </div>
+  <!--End landing-->
+
+  <!--Start content-->
+  <div class="Cairo city" >
+    <div class="container">
+      <br id="ga">
+      <h3 class="placee reveal"> Gayer Anderson Museum </h3>
+      <div class="place">
+        <div class="text-content reveal">
+          <p>Enjoy a journey through the ages at Beit El-Kritliya, where 
+            the charm of Ottoman architecture merges with the rich history 
+            of Cairo.The house comprises two historical residences dating
+            back to the 16th and 17th centuries, elegantly merged to 
+            form one of the prominent attractions in Cairo. Geyer 
+            Anderson Pasha was an English officer who studied medicine
+            in London. He was assigned as a doctor for the English
+            military in 1904 and was deployed in Egypt in 1907.
+          </p>
+        </div>
+        <div class="video-container">
+          <video autoplay controls muted loop class="bg-video"> 
+            <source src="videos/cairo/متحف جايير اندرسون.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+      <!-- Images used to open the lightbox -->
+      <div class="row  gold-row">
+        <div class="column">
+          <img src="photos/القاهرة/متحف جايير اندرسون/جايير اندرسون 3.jpeg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/متحف جايير اندرسون/جايير اندرسون 4.jpeg"  width="370px" onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/متحف جايير اندرسون/جايير اندرسون 5.jpeg"  width="370px" onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/متحف جايير اندرسون/جايير.jpg"  width="370px" onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+        </div>
+      </div>
+
+      <!-- The Modal/Lightbox -->
+      <div id="myModal1" class="modal">
+        <span class="close cursor" onclick="closeModal1()">&times;</span>
+        <div class="modal-content">
+          <div class="mySlides1">
+            <div class="numbertext">1 / 4</div>
+            <img src="photos/القاهرة/متحف جايير اندرسون/جايير اندرسون 3.jpeg" style="width:100%">
+          </div>
+          <div class="mySlides1">
+            <div class="numbertext">2 / 4</div>
+            <img src="photos/القاهرة/متحف جايير اندرسون/جايير اندرسون 4.jpeg" style="width:100%">
+          </div>
+          <div class="mySlides1">
+            <div class="numbertext">3 / 4</div>
+            <img src="photos/القاهرة/متحف جايير اندرسون/جايير اندرسون 5.jpeg" style="width:100%">
+          </div>
+          <div class="mySlides1">
+            <div class="numbertext">4 / 4</div>
+            <img src="photos/القاهرة/متحف جايير اندرسون/جايير.jpg" style="width:100%">
+          </div>
+          <!-- Next/previous controls -->
+          <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+          <!-- Caption text -->
+          <div class="caption-container">
+            <p id="caption">Jayer Anderson Museum </p>
+          </div>
+          <div class="caption-container">
+            <p id="caption">Jayer Anderson Museum </p>
+          </div>
+          <!-- Thumbnail image controls -->
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/متحف جايير اندرسون/جايير اندرسون 3.jpeg" width="150px" onclick="currentSlide1(1)" >
+          </div>
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/متحف جايير اندرسون/جايير اندرسون 4.jpeg"  width="150px"  onclick="currentSlide1(2)" >
+          </div>
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/متحف جايير اندرسون/جايير اندرسون 5.jpeg"  width="150px" onclick="currentSlide1(3)" >
+          </div>
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/متحف جايير اندرسون/جايير.jpg" width="150px"  onclick="currentSlide1(4)">
+          </div>
+        </div>
+      </div>
+
+      <!-- Start Love  -->
+      <div class="like-button reveal">
+        <div class="heart-bg">
+          <div class="heart-icon"></div>
+        </div>
+        <div class="likes-amount">87</div>
+      </div>
+      <!-- End Love -->
+
+      <br id="np">
+      <h3 class="placee reveal"> Nile Palace Museum </h3>
+      <div class="place">
+        <div class="text-content reveal">
+          <p>Get ready to travel through time in a palace that
+            tells a unique story,blending the charm of the past
+            with the splendor of Islamic arts. This enchanting museum,
+            formerly a palace, was built by the hands of Prince
+            Mohammed Ali, son of the former Khedive Mohammed Tawfiq,
+            to showcase his appreciation and presentation of Islamic
+            arts. The museum shines with its magnificent architectural
+            design inspired by Fatimid and Mamluk schools.This palace is
+            located on Manial El-Roda Island in the heart of Cairo.
+          </p>
+        </div>
+        <div class="video-container">
+          <video autoplay controls muted loop class="bg-video">
+            <source src="videos/cairo/متحف قصر النيل.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+      <!-- Images used to open the lightbox -->
+      <div class="row  gold-row">
+        <div class="column">
+          <img src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل 2.jpg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل 3.jpg"  width="370px" onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل.jpeg"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل.jpg"  width="370px" onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+        </div>
+      </div>
+    
+      <!-- The Modal/Lightbox -->
+      <div id="myModal2" class="modal">
+        <span class="close cursor" onclick="closeModal2()">&times;</span>
+        <div class="modal-content">
+          <div class="mySlides2">
+            <div class="numbertext">1 / 4</div>
+            <img src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل 2.jpg" style="width:100%">
+          </div>
+          <div class="mySlides2">
+            <div class="numbertext">2 / 4</div>
+            <img src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل 3.jpg" style="width:100%">
+          </div>
+          <div class="mySlides2">
+            <div class="numbertext">3 / 4</div>
+            <img src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل.jpeg" style="width:100%">
+          </div>
+          <div class="mySlides2">
+            <div class="numbertext">4 / 4</div>
+            <img src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل.jpg" style="width:100%">
+          </div>
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption">  Nile Palace Museum </p>
+        </div>
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل 2.jpg" width="150px" onclick="currentSlide2(1)" >
+        </div>
+        <div class="column">
+          <img class="demo" src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل 3.jpg"  width="150px" onclick="currentSlide2(2)" >
+        </div>
+        <div class="column">
+          <img class="demo" src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل.jpeg"  width="150px" onclick="currentSlide2(3)" >
+        </div>
+        <div class="column">
+          <img class="demo" src="photos/القاهرة/متحف قصر النيل/متحف قصر النيل.jpg" width="150px" onclick="currentSlide2(4)">
+        </div>
+      </div>
+    </div>
+      <!-- Start Love  -->
+      <div class="like-button reveal">
+        <div class="heart-bg">
+          <div class="heart-icon"></div>
+        </div>
+        <div class="likes-amount">91</div>
+      </div>
+      <!-- End Love -->
+
+      <br id="bp">
+      <h3 class="placee reveal"> Baron's Palace </h3>
+      <div class="place">
+        <div class="text-content reveal">
+          <p>The palace where the sun never sets, built by a Belgian
+            businessman- Baron Edward - in Heliopolis district, 
+            is one of the capital's prominent landmarks, attracting
+            passersby with its unique Indian style and enchanting design.
+            The palace's rooftop also provides an open space to enjoy
+            breathtaking views of the city from atop the distinctive tower.
+            The interior design of the palace consists of a basement and
+            two floors topped by a roof. The palace is surrounded by a large 
+            garden from all sides.
+        </p>
+        </div>
+        <div class="video-container"> 
+          <video autoplay controls muted loop class="bg-video"> 
+            <source src="videos/cairo/قصر البارون.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    
+      <!-- Images used to open the lightbox -->
+      <div class="row  gold-row">
+        <div class="column">
+          <img src="photos/القاهرة/قصر البارون/حديقة القصر.jpeg" width="320px" onclick="openModal3();currentSlide3(1)">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/قصر البارون/قصر البارون 2.jpeg"  width="320px" onclick="openModal3();currentSlide3(2)" >
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/قصر البارون/قصر البارون 3.jpeg"   width="320px"  onclick="openModal3();currentSlide3(3)">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/قصر البارون/قصر البارون.jpeg"   width="320px" onclick="openModal3();currentSlide3(4)">
+        </div>
+      </div>
+
+      <!-- The Modal/Lightbox -->
+      <div id="myModal3" class="modal">
+        <span class="close cursor" onclick="closeModal3()">&times;</span>
+        <div class="modal-content">
+
+          <div class="mySlides3">
+            <div class="numbertext">1 / 4</div>
+            <img src="photos/القاهرة/قصر البارون/حديقة القصر.jpeg" style="width:100%">
+          </div>
+
+          <div class="mySlides3">
+            <div class="numbertext">2 / 4</div>
+            <img src="photos/القاهرة/قصر البارون/قصر البارون 2.jpeg" style="width:100%">
+          </div>
+
+          <div class="mySlides3">
+            <div class="numbertext">3 / 4</div>
+            <img src="photos/القاهرة/قصر البارون/قصر البارون 3.jpeg" style="width:100%">
+          </div>
+
+          <div class="mySlides3">
+            <div class="numbertext">4 / 4</div>
+            <img src="photos/القاهرة/قصر البارون/قصر البارون.jpeg" style="width:100%">
+          </div>
+
+          <!-- Next/previous controls -->
+          <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+          <!-- Caption text -->
+          <div class="caption-container">
+            <p id="caption">Baron's Palace </p>
+          </div>
+
+          <!-- Thumbnail image controls -->
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/قصر البارون/حديقة القصر.jpeg" width="170px" onclick="currentSlide3(1)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/قصر البارون/قصر البارون 2.jpeg" width="170px" onclick="currentSlide3(2)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/قصر البارون/قصر البارون 3.jpeg" width="170px" onclick="currentSlide3(3)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/قصر البارون/قصر البارون.jpeg" width="170px" onclick="currentSlide3(4)">
+          </div>
+        </div>
+      </div>
+      <!-- Start Love  -->
+      <div class="like-button reveal" id="like-button3">
+        <div class="heart-bg" id="heart-bg3">
+          <div class="heart-icon" id="heart-icon3"></div>
+        </div>
+        <div class="likes-amount" id="likes-amount3">43</div>
+      </div>
+      <!-- End Love -->
+
+      <br id="sp">
+      <h3  class="dest-name reveal"> Sakakini Palace</h3>
+      <div class="place">
+        <div class="text-content reveal">
+          <p>Located in Sakakini Square in the heart of Cairo, specifically
+            in the Zaher area, this palace was built by Italian architects
+            who came specifically to participate in its construction.It is
+            considered a miniature model of Rococo art and is one of the
+            oldest palaces in Egypt, built in 1897 by Habib Pasha Sakakini.
+            The area was named Sakakini after the construction of the
+            palace.Currently, the palace is under the administration of
+            the Ministry of Culture and the Ministry of Antiquities.
+          </p>     
+        </div>
+        <div class="video-container reveal">
+          <video controls autoplay muted loop class="bg-video">
+            <source src="videos/cairo/قصر السكاكينى.mp4" type="video/mp4">
+            Unfortunately Your Browser Doesn't Support This Video Media
+          </video>
+        </div>
+      </div>
+
+      <!-- Images used to open the lightbox -->
+      <div class="row  gold-row">
+        <div class="column">
+          <img src="photos/القاهرة\قصر السكاكينى\قصر السكاكيني5.jpg" width="320px"  onclick="openModal4();currentSlide4(1)" >
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة\قصر السكاكينى\قصر السكاكنى 3.jpg"  width="320px"  onclick="openModal4();currentSlide4(2)" >
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/قصر السكاكينى/قصر السكاكينى7.jpg"   width="320px" onclick="openModal4();currentSlide4(3)" >
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/قصر السكاكينى/قصر السكاكيني5.jpg"   width="320px" onclick="openModal4();currentSlide4(4)" >
+        </div>
+      </div>
+
+      <!-- The Modal/Lightbox -->
+      <div id="myModal4" class="modal">
+        <span class="close cursor" onclick="closeModal4()">&times;</span>
+        <div class="modal-content">
+
+          <div class="mySlides4">
+            <div class="numbertext">1 / 4</div>
+            <img src="photos/القاهرة/قصر السكاكينى/قصر السكاكنى 3.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides4">
+            <div class="numbertext">2 / 4</div>
+            <img src="photos/القاهرة/قصر السكاكينى/قصر السكاكينى 6.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides4">
+            <div class="numbertext">3 / 4</div>
+            <img src="photos/القاهرة/قصر السكاكينى/قصر السكاكينى7.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides4">
+            <div class="numbertext">4 / 4</div>
+            <img src="photos/القاهرة/قصر السكاكينى/قصر السكاكيني5.jpg" style="width:100%">
+          </div>
+
+          <!-- Next/previous controls -->
+          <a class="prev" onclick="plusSlides4(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides4(1)">&#10095;</a>
+
+          <!-- Caption text -->
+          <div class="caption-container">
+            <p id="caption"> </p>
+          </div>
+          <div class="caption-container">
+            <p id="caption"> Sakakini Palace</p>
+          </div>
+          <!-- End Caption Text -->
+
+          <!-- Thumbnail image controls -->
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/قصر السكاكينى/قصر السكاكنى 3.jpg" width="170px"  onclick="currentSlide4(1)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/قصر السكاكينى/قصر السكاكينى 6.jpg" width="170px"  onclick="currentSlide4(2)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/قصر السكاكينى/قصر السكاكينى7.jpg" width="170px"  onclick="currentSlide4(3)">
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/قصر السكاكينى/قصر السكاكيني5.jpg" width="170px"  onclick="currentSlide4(4)" >
+          </div>
+        </div>
+      </div>
+
+      <!-- Start Love  -->
+      <div class="like-button reveal" id="like-button3">
+        <div class="heart-bg" id="heart-bg3">
+          <div class="heart-icon" id="heart-icon3"></div>
+        </div>
+        <div class="likes-amount" id="likes-amount3">49</div>
+      </div>
+
+      <!-- End Love -->
+
+
+
+
+
+      <br id="mh">
+      <h3  class="dest-name reveal"> The Mosque of Al-Hakim Bi-Amr Allah</h3>
+      <div class="place">
+        <div class="text-content reveal">
+          <p>This mosque, built by the Fatimid caliph Al-Aziz Billah,
+            in the 10th century AD and completed by his son Al-Hakim
+            Bi-Amr Allah,is one of Egypt's oldest and most spacious
+            congregational mosques.Located in Cairo's Gamaliya district
+            near Bab al-Futuh, it showcases ancient architectural
+            beauty and reflects the profound dedication of Islamic
+            civilization to mosque construction. The main entrance
+            lies on the western facade of the mosque, and is monumental
+            in size and design. It is one of the oldest architectural
+            examples of projecting entrances, and was influenced by
+            the great Mosque of Mahdiya in Tunis.
+          </p>
+        </div>
+        <div class="video-container reveal">
+          <video controls autoplay muted loop class="bg-video">
+            <source src="videos/cairo/مسجد الحاكم بامر الله.mp4" type="video/mp4">
+            Unfortunately Your Browser Doesn't Support This Video Media
+          </video>
+        </div>
+      </div>
+
+      <!-- Images used to open the lightbox -->
+      <div class="row  gold-row">
+        <div class="column">
+          <img src="photos/القاهرة/مسجد الحاكم بامر الله/الحاكم بامر الله 2.jpg" width="370px" onclick="openModal5();currentSlide5(1)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/مسجد الحاكم بامر الله/الحاكم بامر الله 3.jpg"  width="370px" onclick="openModal5();currentSlide5(2)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/مسجد الحاكم بامر الله/الحاكم بامر الله5.jpeg"  width="370px"  onclick="openModal5();currentSlide5(3)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/مسجد الحاكم بامر الله/النافورة الحاكم لامر الله.jpg"  width="370px" onclick="openModal5();currentSlide5(4)" class="hover-shadow">
+        </div>
+      </div>
+
+      <!-- The Modal/Lightbox -->
+      <div id="myModal5" class="modal">
+        <span class="close cursor" onclick="closeModal5()">&times;</span>
+        <div class="modal-content">
+
+          <div class="mySlides5">
+            <div class="numbertext">1 / 4</div>
+            <img src="photos/القاهرة/مسجد الحاكم بامر الله/الحاكم بامر الله 2.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides5">
+            <div class="numbertext">2 / 4</div>
+            <img src="photos/القاهرة/مسجد الحاكم بامر الله/الحاكم بامر الله 3.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides5">
+            <div class="numbertext">3 / 4</div>
+            <img src="photos/القاهرة/مسجد الحاكم بامر الله/الحاكم بامر الله5.jpeg" style="width:100%">
+          </div>
+
+          <div class="mySlides5">
+            <div class="numbertext">4 / 4</div>
+            <img src="photos/القاهرة/مسجد الحاكم بامر الله/النافورة الحاكم لامر الله.jpg" style="width:100%">
+          </div>
+
+          <!-- Next/previous controls -->
+          <a class="prev" onclick="plusSlides5(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides5(1)">&#10095;</a>
+
+          <!-- Caption text -->
+          
+          <div class="caption-container">
+            <p id="caption">  The Mosque of Al-Hakim Bi-Amr Allah</p>
+          </div>
+          <!-- End Caption Text -->
+
+          <!-- Thumbnail image controls -->
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/مسجد الحاكم بامر الله/الحاكم بامر الله 2.jpg" width="150px" onclick="currentSlide5(1)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/مسجد الحاكم بامر الله/الحاكم بامر الله 3.jpg"  width="150px" onclick="currentSlide5(2)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/مسجد الحاكم بامر الله/الحاكم بامر الله5.jpeg"  width="150px" onclick="currentSlide5(3)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/مسجد الحاكم بامر الله/النافورة الحاكم لامر الله.jpg" width="150px" onclick="currentSlide5(4)">
+          </div>
+        </div>
+      </div>
+
+      <!-- Start Love  -->
+      <div class="like-button reveal" id="like-button3">
+        <div class="heart-bg" id="heart-bg3">
+          <div class="heart-icon" id="heart-icon3"></div>
+        </div>
+        <div class="likes-amount" id="likes-amount3">66</div>
+      </div>
+
+      <!-- End Love -->
+
+      <br id="cg">
+      <h3  class="dest-name reveal">  Church of St. George</h3>
+      <div class="place">
+        <div class="text-content reveal">
+          <p>Located in Downtown Cairo, St. George Church is believed to 
+            have been built in the 10th century AD, making it one of the
+            oldest religious landmarks in the country.St. George Church
+            is renowned for its magnificent design and ancient architecture
+            that reflects traditional Coptic art.The church houses several
+            religious icons and paintings dating back to the Middle Ages,
+            and is considered a significant place of worship and religious
+            visits for Coptic Christians and visitors from around the world.
+            Additionally, St. George Church serves as a center for religious
+            and cultural activities for the Coptic community in Egypt.
+          </p>
+        </div>
+        <div class="video-container reveal">
+          <video controls autoplay muted loop class="bg-video">
+            <source src="videos/cairo/كنيسة مارجرجس.mp4" type="video/mp4">
+            Unfortunately Your Browser Doesn't Support This Video Media
+          </video>
+        </div>
+      </div>
+
+      <!-- Images used to open the lightbox -->
+      <div class="row  gold-row">
+        <div class="column">
+          <img src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس 2.jpg" width="370px" onclick="openModal6();currentSlide6(1)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس 3.jpg"  width="370px" onclick="openModal6();currentSlide6(2)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس 4.jpg"  width="370px"  onclick="openModal6();currentSlide6(3)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس.jpg"  width="370px" onclick="openModal6();currentSlide6(4)" class="hover-shadow">
+        </div>
+      </div>
+
+      <!-- The Modal/Lightbox -->
+      <div id="myModal6" class="modal">
+        <span class="close cursor" onclick="closeModal6()">&times;</span>
+        <div class="modal-content">
+
+          <div class="mySlides6">
+            <div class="numbertext">1 / 4</div>
+            <img src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس 2.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides6">
+            <div class="numbertext">2 / 4</div>
+            <img src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس 3.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides6">
+            <div class="numbertext">3 / 4</div>
+            <img src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس 4.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides6">
+            <div class="numbertext">4 / 4</div>
+            <img src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس.jpg" style="width:100%">
+          </div>
+
+          <!-- Next/previous controls -->
+          <a class="prev" onclick="plusSlides6(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides6(1)">&#10095;</a>
+
+          <!-- Caption text -->
+          <div class="caption-container">
+            <p id="caption">Church of St. George </p>
+          </div>
+        
+          <!-- End Caption Text -->
+
+          <!-- Thumbnail image controls -->
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس 2.jpg" width="150px" onclick="currentSlide6(1)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس 3.jpg"  width="150px" onclick="currentSlide6(2)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس 4.jpg"  width="150px" onclick="currentSlide6(3)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/كنيسة مارجرجس/كنيسة مارجرجس.jpg" width="150px" onclick="currentSlide6(4)">
+          </div>
+        </div>
+      </div>
+
+      <!-- Start Love  -->
+      <div class="like-button reveal" id="like-button3">
+        <div class="heart-bg" id="heart-bg3">
+          <div class="heart-icon" id="heart-icon3"></div>
+        </div>
+        <div class="likes-amount" id="likes-amount3">66</div>
+      </div>
+
+      <!-- End Love -->
+
+      <br id="wd">
+      <h3  class="dest-name reveal"> Wadi Degla Protectorate </h3>
+      <div class="place">
+        <div class="text-content reveal">
+          <p>Wadi Degla, a significant valley spanning 30 kilometers from
+            east to west, offers safe camping grounds and hosts rare,
+            non-threatening animals such as deer, wild rabbits,and 
+            red foxes.Its mountainous terrain creates a humid and unique
+            atmosphere suitable for nature lovers seeking tranquility
+            and relaxation.Unlike other reserves, Wadi Degla allows the
+            use of bicycles,adding to the adventure and enjoyment of
+            visitors. It is considered a great escape from the hustle of
+            cities for those who wish to spend a relaxing time among 
+            nature.You will get the chance to observe amazing views,
+            enjoy clean fresh air and do several entertaining activities. 
+        </p>
+        </div>
+        <div class="video-container reveal">
+          <video controls autoplay muted loop class="bg-video">
+            <source src="videos/cairo/محمية وادى دجلة.mp4" type="video/mp4">
+            Unfortunately Your Browser Doesn't Support This Video Media
+          </video>
+        </div>
+      </div>
+
+      <!-- Images used to open the lightbox -->
+      <div class="row  gold-row">
+        <div class="column">
+          <img src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة 2.jpg" width="370px" onclick="openModal7();currentSlide7(1)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة 3.jpg"  width="370px" onclick="openModal7();currentSlide7(2)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة 4.jpg"  width="370px"  onclick="openModal7();currentSlide7(3)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة.jpg"  width="370px" onclick="openModal7();currentSlide7(4)" class="hover-shadow">
+        </div>
+      </div>
+
+      <!-- The Modal/Lightbox -->
+      <div id="myModal7" class="modal">
+        <span class="close cursor" onclick="closeModal7()">&times;</span>
+        <div class="modal-content">
+
+          <div class="mySlides7">
+            <div class="numbertext">1 / 4</div>
+            <img src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة 2.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides7">
+            <div class="numbertext">2 / 4</div>
+            <img src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة 3.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides7">
+            <div class="numbertext">3 / 4</div>
+            <img src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة 4.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides7">
+            <div class="numbertext">4 / 4</div>
+            <img src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة.jpg" style="width:100%">
+          </div>
+
+          <!-- Next/previous controls -->
+          <a class="prev" onclick="plusSlides7(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides7(1)">&#10095;</a>
+
+          <!-- Caption text -->
+          <div class="caption-container">
+            <p id="caption"> </p>
+          </div>
+          <div class="caption-container">
+            <p id="caption"> Wadi Degla Protectorate </p>
+          </div>
+          <!-- End Caption Text -->
+
+          <!-- Thumbnail image controls -->
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة 2.jpg" width="150px" onclick="currentSlide7(1)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة 3.jpg"  width="150px" onclick="currentSlide7(2)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة 4.jpg"  width="150px" onclick="currentSlide7(3)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/محمية وادى دجلة/محمية وادى دجلة.jpg" width="150px" onclick="currentSlide7(4)">
+          </div>
+        </div>
+      </div>
+
+      <!-- Start Love  -->
+      <div class="like-button reveal" id="like-button3">
+        <div class="heart-bg" id="heart-bg3">
+          <div class="heart-icon" id="heart-icon3"></div>
+        </div>
+        <div class="likes-amount" id="likes-amount3">66</div>
+      </div>
+
+      <!-- End Love -->
+
+      <br id="ff">
+      <h3  class="dest-name reveal">Fossil Forest </h3>
+      <div class="place">
+        <div class="text-content reveal">
+          <p>Fossil forest epitomize the stories of life on Earth millions
+            of years ago, making them an exciting tourist destination for
+            those interested in natural history. These unique sites serve
+            as giant natural museums that offer visitors a unique window
+            into ancient eras.Alongside their scientific appeal,fossil 
+            forest  provide thrilling opportunities for adventure,allowing
+            visitors to explore and discover the biological and cultural
+            diversity of the surrounding area.Simply put,fossil forest
+            are an exciting destination that blends science and adventure,
+            making them a distinctive choice for travelers seeking
+            new and exhilarating experiences.
+        </p>
+        </div>
+        <div class="video-container reveal">
+          <video controls autoplay muted loop class="bg-video">
+            <source src="videos/cairo/محمية الغابة المتحجرة_001.mp4" type="video/mp4">
+            Unfortunately Your Browser Doesn't Support This Video Media
+          </video>
+        </div>
+      </div>
+
+      <!-- Images used to open the lightbox -->
+      <div class="row  gold-row">
+        <div class="column">
+          <img src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 2.jpeg" width="370px" onclick="openModal8();currentSlide8(1)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 3.jpg"  width="370px" onclick="openModal8();currentSlide8(2)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 4.jpg"  width="370px"  onclick="openModal8();currentSlide8(3)" class="hover-shadow">
+        </div>
+        <div class="column">
+          <img src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 7 .jpeg"  width="370px" onclick="openModal8();currentSlide8(4)" class="hover-shadow">
+        </div>
+      </div>
+
+      <!-- The Modal/Lightbox -->
+      <div id="myModal8" class="modal">
+        <span class="close cursor" onclick="closeModal8()">&times;</span>
+        <div class="modal-content">
+
+          <div class="mySlides8">
+            <div class="numbertext">1 / 4</div>
+            <img src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 2.jpeg" style="width:100%">
+          </div>
+
+          <div class="mySlides8">
+            <div class="numbertext">2 / 4</div>
+            <img src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 3.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides8">
+            <div class="numbertext">3 / 4</div>
+            <img src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 4.jpg" style="width:100%">
+          </div>
+
+          <div class="mySlides8">
+            <div class="numbertext">4 / 4</div>
+            <img src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 7 .jpeg" style="width:100%">
+          </div>
+
+          <!-- Next/previous controls -->
+          <a class="prev" onclick="plusSlides8(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides8(1)">&#10095;</a>
+
+          <!-- Caption text -->
+          <div class="caption-container">
+            <p id="caption"> </p>
+          </div>
+          <div class="caption-container">
+            <p id="caption">  Fossil Forest </p>
+          </div>
+          <!-- End Caption Text -->
+
+          <!-- Thumbnail image controls -->
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 2.jpeg" width="150px" onclick="currentSlide8(1)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 3.jpg"  width="150px" onclick="currentSlide8(2)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 4.jpg"  width="150px" onclick="currentSlide8(3)" >
+          </div>
+
+          <div class="column">
+            <img class="demo" src="photos/القاهرة/محمية الغابات المتحجرة/محمية الغابات المتحجرة 7 .jpeg" width="150px" onclick="currentSlide8(4)">
+          </div>
+        </div>
+      </div>
+
+      <!-- Start Love  -->
+      <div class="like-button reveal" id="like-button3">
+        <div class="heart-bg" id="heart-bg3">
+          <div class="heart-icon" id="heart-icon3"></div>
+        </div>
+        <div class="likes-amount" id="likes-amount3">66</div>
+      </div>
+
+      <!-- End Love -->
+    </div>
+  </div>
+  <!-- End  Content-->
+  <hr class="last-goldhr">
+  <!-- Start Testimonials Section -->
+  <div class="testimonials" id="goldtestimonials">
+    <h2 class="main-title reveal"> Visitors Comments </h2>
+    <div class="container reveal">
+      <div class="box">
+        <img src="avatar/f1.jpg" alt="profile photo">
+        <h3> lily </h3>
+        <span class="title"> Abu Dabbab Beach</span>
+          <div class="rate">
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-solid fa-star filled"></i>
+          </div>
+        <p>
+          The palaces in Egypt are truly of a different nature. The nature of the environment and the style of
+          architecture are truly wonderful. They are different from any palaces you have visited before. 
+          Therefore, Egypt always has a magic that you cannot resist. You do not feel it until you 
+          find yourself on its land enjoying watching its beauty.
+        </p>
+      </div>
+
+      
+      <div class="box">
+        <img src="avatar\m2.jpg" alt="profile photo">
+        <h3> Mark </h3>
+        <span class="title"> Al-Nayzak Lake </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+          
+        </div>
+        <p>
+          I am aware that Egypt is full of archaeological sites, but discovering these places was a surprise to me,
+          as I had never heard of them before. I think that there are many new places that
+          we need to visit in the next vacation, as Egypt is full of more.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar\f3.jpg" alt="profile photo">
+        <h3> Sara </h3>
+        <span class="title"> Baron Palace </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          
+        </div>
+        <p>
+          Baron Palace This place caught my attention, as the pictures of the palace are very striking and beautiful,
+          but after reading more about it, I discovered that it is not an ordinary place, but behind it is an interesting
+            and questionable story, and this proves that tourist places in Egypt are not just beautiful places, 
+            but rather that every place tells a different story.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar\m3.jpg" alt="profile photo">
+        <h3> Zack </h3>
+        <span class="title"> Ras Hankorab Beach</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        
+        </div>
+        <p>
+          I am interested in Egyptian history and civilization, so I am studying about them now.
+          I thought I knew most of the historical places in Egypt, but discovering these places made
+            me a little frustrated due to my limited knowledge of Egypt’s great history.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar\f5.jpg" alt="profile photo">
+        <h3>jennie  </h3>
+        <span class="title"> Wadi El-Qulaan</span>
+          <div class="rate">
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-regular fa-star-half-stroke half-filled"></i>
+            <i class="fa-regular fa-star empty"></i>
+          </div>
+        <p>
+          I think I knew why Egypt is called the mother of the world now, it contains places that represent all eras,
+          all cultures and religions, something truly unique. I do not think this is available in any other country.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar\m4.jpg" alt="profile photo">
+        <h3> leo </h3>
+        <span class="title"> Ras Hankorab Beach</span>
+          <div class="rate">
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-solid fa-star filled"></i>
+            <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          </div>
+        <p>
+          My ideas about places in ​​Cairo were only the Egyptian Museum and the Nile River. I did not know that it contained any other places,
+          but discovering such charming places is an amazing thing.
+        </p>
+      </div>
+    </div>
+  </div>
+  <!-- End Testimonials Section -->
+  </body>
+  <script src="javascript/main.js"> </script>  
+  
+  <script>
+    // Function to open modal for 4th place
+  function openModal4() {
+    document.getElementById("myModal4").style.display = "block";
+  }
+
+  // Function to close modal for 4th place
+  function closeModal4() {
+    document.getElementById("myModal4").style.display = "none";
+  }
+
+  // Function to control slides in modal for 4th place
+  var slideIndex4 = 1;
+  showSlides4(slideIndex4);
+
+  function plusSlides4(n) {
+    showSlides4(slideIndex4 += n);
+  }
+
+  function currentSlide4(n) {
+    showSlides4(slideIndex4 = n);
+  }
+
+  function showSlides4(n) {
+    var i;
+    var slides = document.getElementsByClassName("mySlides4");
+    var dots = document.getElementsByClassName("demo");
+    var captionText = document.getElementById("caption");
+
+    if (n > slides.length) {
+        slideIndex4 = 1;
+    }
+    if (n < 1) {
+        slideIndex4 = slides.length;
+    }
+
+    for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+
+    for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+    }
+
+    slides[slideIndex4 - 1].style.display = "block";
+    dots[slideIndex4 - 1].className += " active";
+    captionText.innerHTML = dots[slideIndex4 - 1].alt;
+  }
+
+
+  // Function to open modal for 5th place
+  function openModal5() {
+    document.getElementById("myModal5").style.display = "block";
+  }
+
+  // Function to close modal for 5th place
+  function closeModal5() {
+    document.getElementById("myModal5").style.display = "none";
+  }
+
+  // Function to control slides in modal for 5th place
+  var slideIndex5 = 1;
+  showSlides5(slideIndex5);
+
+  function plusSlides5(n) {
+    showSlides5(slideIndex5 += n);
+  }
+
+  function currentSlide5(n) {
+    showSlides5(slideIndex5 = n);
+  }
+
+  function showSlides5(n) {
+    var i;
+    var slides = document.getElementsByClassName("mySlides5");
+    var dots = document.getElementsByClassName("demo");
+    var captionText = document.getElementById("caption");
+
+    if (n > slides.length) {
+        slideIndex5 = 1;
+    }
+    if (n < 1) {
+        slideIndex5 = slides.length;
+    }
+
+    for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+
+    for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+    }
+
+    slides[slideIndex5 - 1].style.display = "block";
+    dots[slideIndex5 - 1].className += " active";
+    captionText.innerHTML = dots[slideIndex5 - 1].alt;
+  }
+
+
+  // Open the Modal for the 6th place
+  function openModal6() {
+      document.getElementById("myModal6").style.display = "block";
+    }
+    // Close the Modal for the 6th place
+    function closeModal6() {
+      document.getElementById("myModal6").style.display = "none";
+    }
+    var slideIndex6 = 1;
+    showSlides6(slideIndex6);
+    // Next/previous controls for the 6th place
+    function plusSlides6(n) {
+      showSlides6(slideIndex6 += n);
+    }
+    // Thumbnail image controls for the 6th place
+    function currentSlide6(n) {
+      showSlides6(slideIndex6 = n);
+    }
+    function showSlides6(n) {
+      var i;
+      var slides = document.getElementsByClassName("mySlides6");
+      var dots = document.getElementsByClassName("demo");
+      if (n > slides.length) {slideIndex6 = 1}
+      if (n < 1) {slideIndex6 = slides.length}
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex6-1].style.display = "block";
+      dots[slideIndex6-1].className += " active";
+    
+    }
+
+
+    // Open the Modal for the 7th place
+    function openModal7() {
+      document.getElementById("myModal7").style.display = "block";
+    } 
+    // Close the Modal for the 7th place
+    function closeModal7() {
+      document.getElementById("myModal7").style.display = "none";
+    }
+    var slideIndex7 = 1;
+    showSlides7(slideIndex7);
+    // Next/previous controls for the 7th place
+    function plusSlides7(n) {
+      showSlides7(slideIndex7 += n);
+    }
+    // Thumbnail image controls for the 7th place
+    function currentSlide7(n) {
+      showSlides7(slideIndex7 = n);
+    }
+    function showSlides7(n) {
+      var i;
+      var slides = document.getElementsByClassName("mySlides7");
+      var dots = document.getElementsByClassName("demo");
+      if (n > slides.length) {slideIndex7 = 1}
+      if (n < 1) {slideIndex7 = slides.length}
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex7-1].style.display = "block";
+      dots[slideIndex7-1].className += " active";
+    }
+
+
+    // Open the Modal for the 8th place
+    function openModal8() {
+      document.getElementById("myModal8").style.display = "block";
+    }
+    // Close the Modal for the 8th place
+    function closeModal8() {
+      document.getElementById("myModal8").style.display = "none";
+    }
+    var slideIndex8 = 1;
+    showSlides8(slideIndex8);
+    // Next/previous controls for the 8th place
+    function plusSlides8(n) {
+      showSlides8(slideIndex8 += n);
+    }
+    // Thumbnail image controls for the 8th place
+    function currentSlide8(n) {
+      showSlides8(slideIndex8 = n);
+    }
+    function showSlides8(n) {
+      var i;
+      var slides = document.getElementsByClassName("mySlides8");
+      var dots = document.getElementsByClassName("demo");
+      if (n > slides.length) {slideIndex8 = 1}
+      if (n < 1) {slideIndex8 = slides.length}
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex8-1].style.display = "block";
+      dots[slideIndex8-1].className += " active";
+    }
+   // End  IMAGE SLIDER 
+  </script>
+    
+  </html>

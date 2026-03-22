@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en" id="gold">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Aswan </title>
+        <!-- reset file -->
+        <link rel="stylesheet" href="css/reset.css">
+        <!-- Render All Elements Normally  -->
+          <link rel="stylesheet" href="css/normalize.css">
+        <!-- Font Awesome Icons -->
+          <link rel="stylesheet" href="css/all.min.css">
+        <!-- css File -->
+        <link rel="stylesheet" href="css/Cities.css">
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous">
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px" >
+    </a>
+    <nav class="blue">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" >Home</a></li> 
+        <!-- Start Mega Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+        <li><a class="active" href="#">Aswan</a></li> 
+        <!-- Start Drop Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#ti">Temple of Isis</a>
+            <a href="#gs"> Gharb Soheil Nubian Village</a>
+            <a href="#hi">Hisa Island</a>
+            <a href="#tin">Tingar Island</a>
+            <a href="#ei">El-Nabatat Island</a>
+            <a href="#el"> Elephantine island </a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+<!--start landing-->
+<div id="aswan-landing" class="landing"  >
+    <div class="overlay">
+      <div class="text-landing">
+        <div class="content">
+            <h2> Aswan </h2>
+            <p> Aswan, Egypt's timeless oasis on the majestic Nile. Experience tranquil beauty and ancient wonders, from the embrace of the Nile's waters to the warmth of the desert sun. Marvel at the Aswan High Dam and colossal temples of Abu Simbel. Here, past and present converge in harmony—a sanctuary where every moment celebrates life and history. Welcome to a land where time stands still, and the soul finds solace amidst the wonders of the Nile</p>
+        </div>
+      </div> 
+    </div>
+  </div>
+  <!--End landing-->
+
+  <!--Start content-->
+<div class="aswan city" >
+  <div class="container">
+    <br id="ti">
+    <h3 class="dest-name reveal"> Temple of Isis </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Get ready for a journey through time at the Temple of Isis in Aswan, where history blends with art in a magical way. This temple stands as a witness to the greatness of ancient Egyptian civilization, preserving its remarkable details for over 3200 years. Discover the beauty of the ornate arches and exquisite carvings that tell the story of the worship of the goddess Isis and her deities. Prepare to explore this enchanting world and uncover its mysterious secrets at every turn
+        </p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/aswan/معبد ايزيس.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+    <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/aswan/ايزيس/ايزيس11.jpg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/ايزيس/ايزيس2.jpg"  width="370px" onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/ايزيس/ايزيس3.jpg"  width="370px" onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/ايزيس/ايزيس4.jpg"  width="370px" onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+      <div class="mySlides1">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/aswan/ايزيس/ايزيس11.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/aswan/ايزيس/ايزيس2.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/aswan/ايزيس/ايزيس3.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/aswan/ايزيس/ايزيس4.jpg" style="width:100%">
+      </div>
+
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption"> </p>
+      </div>
+
+      <div class="caption-container">
+        <p id="caption"> Temple of Isis  </p>
+      </div>
+
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/aswan/ايزيس/ايزيس11.jpg" width="150px" onclick="currentSlide1(1)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/aswan/ايزيس/ايزيس2.jpg"  width="150px"  onclick="currentSlide1(2)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/aswan/ايزيس/ايزيس3.jpg"  width="150px" onclick="currentSlide1(3)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/aswan/ايزيس/ايزيس4.jpg" width="150px"  onclick="currentSlide1(4)">
+      </div>
+    </div>
+    </div>
+
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">47</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="gs">
+    <h3 class="dest-name reveal"> Gharb Soheil Nubian Village </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Get ready for a unique journey to the Nubian village of Gharb Soheil in Aswan, where history and culture merge in a charming experience on the banks of the Nile. The village thrives with its lively atmosphere and rich history, making it an ideal destination for travelers seeking an authentic experience. Discover the charm of its traditional Nubian houses and enjoy a tour through its lively alleyways. Experience the taste of Nubian tea and enjoy a camel ride in an entertaining tour, then explore its bustling markets filled with beautiful handicrafts. Make this unique experience an unforgettable memory in the heart of the Egyptian desert
+        </p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video">
+          <source src="videos/aswan/قريه سهيل.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/aswan/سهيل/سهيل1.jpg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/سهيل/سهيل2.jpg"  width="370px" onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/سهيل/سهيل3.jpg"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/سهيل/سهيل4.jpg"  width="370px" onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+  
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+  
+      <div class="mySlides2">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/aswan/سهيل/سهيل1.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/aswan/سهيل/سهيل2.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/aswan/سهيل/سهيل3.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/aswan/سهيل/سهيل4.jpg" style="width:100%">
+      </div>
+  
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+  
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption">  Gharb Soheil nubian village </p>
+      </div>
+  
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/aswan/سهيل/سهيل1.jpg" width="150px" onclick="currentSlide2(1)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/aswan/سهيل/سهيل2.jpg"  width="150px" onclick="currentSlide2(2)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/aswan/سهيل/سهيل3.jpg"  width="150px" onclick="currentSlide2(3)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/aswan/سهيل/سهيل4.jpg" width="150px" onclick="currentSlide2(4)">
+      </div>
+    </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">191</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="hi">
+    <h3 class="dest-name reveal">Hisa Island</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Prepare to discover Hisa Island in Aswan, a unique world blending great history and enchanting nature. The island boasts a strategic location between the Aswan Reservoir and the High Dam, and is home to Pharaonic ruins and traditional Nubian houses. Hisa Island attracts visitors with its stunning views and peaceful atmosphere, reflecting the lives of its inhabitants who adhere to ancient traditions and customs. Make your tour of Hisa an unforgettable experience, where you can explore archaeological sites and learn about the lifestyle and traditional occupations of the local residents
+        </p>
+      </div>
+      <div class="video-container"> 
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/aswan/جزيره هيسا.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+    <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/aswan/هيسا/هيسا1.jpg" width="370px" onclick="openModal3();currentSlide3(1)">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/هيسا/هيسا2.jpg"  width="370px" onclick="openModal3();currentSlide3(2)" >
+      </div>
+      <div class="column">
+        <img src="photos/aswan/هيسا/هيسا3.jpg"   width="370px"  onclick="openModal3();currentSlide3(3)">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/هيسا/هيسا4.jpg"   width="370px" onclick="openModal3();currentSlide3(4)">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/aswan/هيسا/هيسا1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/aswan/هيسا/هيسا2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/aswan/هيسا/هيسا3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/aswan/هيسا/هيسا4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption">Hisa Island </p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/aswan/هيسا/هيسا1.jpg" width="150px" onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/هيسا/هيسا2.jpg" width="150px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/هيسا/هيسا3.jpg" width="150px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/هيسا/هيسا4.jpg" width="150px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">88</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="tin">
+    <h3  class="dest-name reveal"> Tingar Island</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>One of the most magnificent islands you might come across in your lifetime is Tingar Island. It's a solitary island situated in a unique river, specifically the Nile River in Aswan. It's characterized by its stunning natural beauty and picturesque views, along with its enchanting blue waters. What's remarkable is that for a moment, you might forget you're within the Nile River, because the water's color is so mesmerizingly similar to that of the sea. The turquoise hue blankets much of the island, as if it has shed its identity as part of the Nile River.
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/aswan/جزيره تنجار.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/aswan/تنجار/تنجار1.jpeg" width="370px"  onclick="openModal4();currentSlide4(1)" >
+      </div>
+      <div class="column">
+        <img src="photos/aswan/تنجار/تنجار2.jpg"  width="370px"  onclick="openModal4();currentSlide4(2)" >
+      </div>
+      <div class="column">
+        <img src="photos/aswan/تنجار/تنجار3.jpg"   width="370px" onclick="openModal4();currentSlide4(3)" >
+      </div>
+      <div class="column">
+        <img src="photos/aswan/تنجار/تنجار4.jpg"   width="370px" onclick="openModal4();currentSlide4(4)" >
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal4" class="modal">
+      <span class="close cursor" onclick="closeModal4()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides4">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/aswan/تنجار/تنجار1.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/aswan/تنجار/تنجار2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/aswan/تنجار/تنجار3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/aswan/تنجار/تنجار4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides4(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides4(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Tingar Island </p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/aswan/تنجار/تنجار1.jpeg" width="150px"  onclick="currentSlide4(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/تنجار/تنجار2.jpg" width="150px"  onclick="currentSlide4(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/تنجار/تنجار3.jpg" width="150px"  onclick="currentSlide4(3)">
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/تنجار/تنجار4.jpg" width="150px"  onclick="currentSlide4(4)" >
+        </div>
+      </div>
+    </div>
+
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">146</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="ei">
+    <h3  class="dest-name reveal"> El-Nabatat Island </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>One of the most enchanting places resembling a green jewel amidst the fertile Nile. This island represents a unique natural museum, being one of the oldest and rarest botanical gardens and islands in the world, housing various rare plant species. Its establishment dates back to 1898 during the British period in Egypt when it was used as a site for military campaign leadership due to its prominent strategic location in the middle of the Nile River
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/aswan/جزيره النباتات.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/aswan/النباتات/النباتا36.jpg" width="370px" onclick="openModal5();currentSlide5(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/النباتات/النباتات1.jpg"  width="370px" onclick="openModal5();currentSlide5(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/النباتات/النباتات2.jpg"  width="370px"  onclick="openModal5();currentSlide5(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/النباتات/النباتات4.jpg"  width="370px" onclick="openModal5();currentSlide5(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal5" class="modal">
+      <span class="close cursor" onclick="closeModal5()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides5">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/aswan/النباتات/النباتا36.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides5">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/aswan/النباتات/النباتات1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides5">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/aswan/النباتات/النباتات2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides5">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/aswan/النباتات/النباتات4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides5(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides5(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        
+        <div class="caption-container">
+          <p id="caption">  El-Nabatat Island </p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/aswan/النباتات/النباتا36.jpg" width="150px" onclick="currentSlide5(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/النباتات/النباتات1.jpg"  width="150px" onclick="currentSlide5(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/النباتات/النباتات2.jpg"  width="150px" onclick="currentSlide5(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/النباتات/النباتات4.jpg" width="150px" onclick="currentSlide5(4)">
+        </div>
+      </div>
+    </div>
+    
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">166</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="el">
+    <h3  class="dest-name reveal">   Elephantine island </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>One of the historical gems on the banks of the Nile.
+          A tranquil area in the heart of Aswan that tells the story of ancient Egyptian civilization and its rich history, as it hosts many antiquities dating back to ancient times and is famous for its Pharaonic temples and rock-cut tombs. It has also managed to attract attention with its breathtaking views and natural charm          
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/aswan/جزيره الفنتين.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+    
+    <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/aswan/الفنتين/الفنتين1.jpg" width="370px" onclick="openModal6();currentSlide6(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/الفنتين/الفنتين2.jpg"  width="370px" onclick="openModal6();currentSlide6(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/الفنتين/الفنتين3.png"  width="370px"  onclick="openModal6();currentSlide6(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/aswan/الفنتين/الفنتين4.jpg"  width="370px" onclick="openModal6();currentSlide6(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal6" class="modal">
+      <span class="close cursor" onclick="closeModal6()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides6">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/aswan/الفنتين/الفنتين1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides6">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/aswan/الفنتين/الفنتين2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides6">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/aswan/الفنتين/الفنتين3.png" style="width:100%">
+        </div>
+
+        <div class="mySlides6">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/aswan/الفنتين/الفنتين4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides6(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides6(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> Crystal Mountain </p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/aswan/الفنتين/الفنتين1.jpg" width="150px" onclick="currentSlide6(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/الفنتين/الفنتين2.jpg"  width="150px" onclick="currentSlide6(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/الفنتين/الفنتين3.png"  width="150px" onclick="currentSlide6(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/aswan/الفنتين/الفنتين4.jpg" width="150px" onclick="currentSlide6(4)">
+        </div>
+      </div>
+    </div>
+    
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">195</div>
+    </div>
+    <!-- End Love -->
+  </div>
+</div>
+<!-- End  Content-->
+
+<hr class="last-bluehr">
+
+<!-- Start Testimonials Section -->
+<div class="testimonials" id="goldtestimonials">
+  <h2 class="main-title"> Visitors Comments </h2>
+  <div class="container reveal">
+    <div class="box">
+      <img src="avatar/m2.jpg" alt="profile photo">
+      <h3> Charlie K </h3>
+      <span class="title">  Gharb Soheil Nubian Village </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        Discovering Gharb Soheil Nubian Village in Aswan for the first time was a revelation. The sheer beauty of the
+        village took me by surprise, and the architecture was simply stunning. I never imagined a village could be this
+        picturesque until I set foot here. It's a hidden gem that offers a glimpse into the vibrant culture and beauty 
+        of Nubian heritage, making it a truly unforgettable experience for any traveler
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/m3.jpg" alt="profile photo">
+      <h3> Jacob U</h3>
+      <span class="title"> Hisa Island </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star empty"></i>
+        
+      </div>
+      <p>
+        Embarking on my first journey to Hisa Island in Aswan left me utterly mesmerized. The sheer beauty of the island 
+        surpassed all expectations, and the stunning architecture of the buildings added to its allure. But it was the 
+        breathtaking views that truly stole my heart, leaving me in awe of nature's grandeur. A must-visit destination for
+        anyone seeking serenity and natural beauty.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/f5.jpg" alt="profile photo">
+      <h3> Liam L </h3>
+      <span class="title">Tingar Island </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        
+      </div>
+      <p>
+        Visiting Tingar Island in Aswan for the first time was an unforgettable experience. The island's natural 
+        beauty took my breath away, and the remarkable architecture of the buildings added to its charm. But it was 
+        the breathtaking views that truly captivated me, offering a glimpse of paradise on Earth. A must-visit
+        destination for any traveler seeking serenity and awe-inspiring vistas
+      </p>
+    </div>
+    <div class="box">
+      <img src="avatar/f4.jpg" alt="profile photo">
+      <h3> Jennifer K </h3>
+      <span class="title">  El-Nabatat Island </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+      </div>
+      <p>
+        Exploring El-Nabatat Island in Aswan for the first time was an enchanting adventure. The island's natural splendor 
+        left me spellbound, and the abundance of unfamiliar plants added to its allure. Everywhere I looked, there were 
+        breathtaking views that left me in awe of nature's wonders. It's a must-visit destination for any traveler seeking 
+        to immerse themselves in the beauty of Aswan's landscape
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/f3.jpg" alt="profile photo">
+      <h3> Victoria E</h3>
+      <span class="title"> Elephantine Island </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+      </div>
+      <p>
+        Visiting Elephantine Island in Aswan for the first time was an unforgettable experience. The island's natural beauty was 
+        truly captivating, and the ancient buildings added a sense of wonder to the landscape. The views from the island were 
+        absolutely breathtaking, offering a glimpse into the timeless charm of Egypt's majestic riverfront. A must-visit destination
+        for any traveler seeking beauty and history intertwined.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/f2.jpg" alt="profile photo">
+      <h3> Tracy W </h3>
+      <span class="title">Isis Temple </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        <i class="fa-regular fa-star empty"></i>
+      </div>
+      <p>
+        Visiting the Temple of Isis in Aswan for the first time was absolutely breathtaking. The beauty of the ancient structure 
+        left me speechless, and the intricate carvings and hieroglyphics were simply mesmerizing. It's a remarkable testament to 
+        Egypt's rich history and architectural prowess, making it a must-visit destination for any traveler seeking awe-inspiring 
+        beauty and historical wonder
+      </p>
+    </div>
+
+    
+
+  </div>
+</div>
+<!-- End Testimonials Section -->
+
+  </body>
+  <script src="javascript/main.js"> </script>
+    
+  <script>
+// Function to open modal for 4th place
+function openModal4() {
+  document.getElementById("myModal4").style.display = "block";
+}
+
+// Function to close modal for 4th place
+function closeModal4() {
+  document.getElementById("myModal4").style.display = "none";
+}
+
+// Function to control slides in modal for 4th place
+var slideIndex4 = 1;
+showSlides4(slideIndex4);
+
+function plusSlides4(n) {
+  showSlides4(slideIndex4 += n);
+}
+
+function currentSlide4(n) {
+  showSlides4(slideIndex4 = n);
+}
+
+function showSlides4(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides4");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+
+  if (n > slides.length) {
+      slideIndex4 = 1;
+  }
+  if (n < 1) {
+      slideIndex4 = slides.length;
+  }
+
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+
+  slides[slideIndex4 - 1].style.display = "block";
+  dots[slideIndex4 - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex4 - 1].alt;
+}
+
+
+// Function to open modal for 5th place
+function openModal5() {
+  document.getElementById("myModal5").style.display = "block";
+}
+
+// Function to close modal for 5th place
+function closeModal5() {
+  document.getElementById("myModal5").style.display = "none";
+}
+
+// Function to control slides in modal for 5th place
+var slideIndex5 = 1;
+showSlides5(slideIndex5);
+
+function plusSlides5(n) {
+  showSlides5(slideIndex5 += n);
+}
+
+function currentSlide5(n) {
+  showSlides5(slideIndex5 = n);
+}
+
+function showSlides5(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides5");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+
+  if (n > slides.length) {
+      slideIndex5 = 1;
+  }
+  if (n < 1) {
+      slideIndex5 = slides.length;
+  }
+
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+
+  slides[slideIndex5 - 1].style.display = "block";
+  dots[slideIndex5 - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex5 - 1].alt;
+}
+
+
+// Open the Modal for the 6th place
+function openModal6() {
+    document.getElementById("myModal6").style.display = "block";
+  }
+  // Close the Modal for the 6th place
+  function closeModal6() {
+    document.getElementById("myModal6").style.display = "none";
+  }
+  var slideIndex6 = 1;
+  showSlides6(slideIndex6);
+  // Next/previous controls for the 6th place
+  function plusSlides6(n) {
+    showSlides6(slideIndex6 += n);
+  }
+  // Thumbnail image controls for the 6th place
+  function currentSlide6(n) {
+    showSlides6(slideIndex6 = n);
+  }
+  function showSlides6(n) {
+    var i;
+    var slides = document.getElementsByClassName("mySlides6");
+    var dots = document.getElementsByClassName("demo");
+    if (n > slides.length) {slideIndex6 = 1}
+    if (n < 1) {slideIndex6 = slides.length}
+    for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+    }
+    for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+    }
+    slides[slideIndex6-1].style.display = "block";
+    dots[slideIndex6-1].className += " active";
+  
+  }
+// End  IMAGE SLIDER 
+    </script>
+    
+    
+  </html>

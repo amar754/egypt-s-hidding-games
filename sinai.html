@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en" id="blue">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinai</title>
+  <!-- reset file -->
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- Render All Elements Normally  -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css File -->
+  <!-- <link rel="stylesheet" href="css/sinai.css"> -->
+  <link rel="stylesheet" href="css/Cities.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous">
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px">
+    </a>
+
+    <nav class="blue">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" > Home </a></li>
+        <!-- Start Mega Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <li><a class="active" href="#"> Sinai </a></li>
+        <!-- Start Drop Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#cc"> The Colored Canyon  </a>
+            <a href="#zpa"> The Zaranik Protected Area </a>
+            <a href="#wg"> Wadi Gharandel </a>
+          </div>
+        </li>
+        <!-- End Drop Menu -->
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+<!-- Start Landing -->
+<div id="sinailanding" class="landing">
+  <div class="overlay">
+    <div class="text-landing">
+      <div class="content">
+        <h2> Sinai </h2>
+        <p> Sinai, Egypt's crown jewel, 
+          where ancient tales whisper among towering peaks and 
+          azure waters caress golden shores. Here, amidst timeless 
+          splendor, feel a profound sense of reverence and awe. In 
+          the shadow of Mount Sinai, history converges with the eternal, 
+          reminding us of our resilience and capacity for greatness. Embrace 
+          this sacred space, where every step is a prayer and every breath a 
+          blessing. Welcome home.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Landing -->
+
+
+<!-- Start  Content-->
+<div class="Sinai city">
+  <div class="container">
+    <br id="cc">
+    <h3  class="placee reveal">The Colored Canyon </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>is located north of Dahab city and is considered one of nature's wonders. 
+          It is a maze of sandstone rocks with stunning colors, making it one of the 
+          most beautiful landmarks in Sinai. The colors of the rocks blend harmoniously 
+          with nature, creating artistic masterpieces that captivate the eyes.
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/sina/الوادي الملون.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+
+        </video>
+      </div>
+    </div>
+
+      <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/sina/وادي ملون/c1.jpg" width="370px"  onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/sina/وادي ملون/c2.jpg" width="370px" onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/sina/وادي ملون/c3.jpg"  width="370px"  onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/sina/وادي ملون/c4.jpg" width="370px" onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides1">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/sina/وادي ملون/c1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/sina/وادي ملون/c2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/sina/وادي ملون/c3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/sina/وادي ملون/c4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> The Colored Canyon</p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> The Colored Canyon</p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/sina/وادي ملون/c1.jpg" width="150px" onclick="currentSlide1(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/sina/وادي ملون/c2.jpg" width="150px" onclick="currentSlide1(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/sina/وادي ملون/c3.jpg"  width="150px" onclick="currentSlide1(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/sina/وادي ملون/c4.jpg" width="150px" onclick="currentSlide1(4)">
+        </div>
+      </div>
+    </div>
+
+      <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">77</div>
+    </div>
+
+    <!-- End Love -->
+
+
+    <br id="zpa" >
+    <h3 class="placee reveal"> The Zaranik Protected Area </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>The Zaranik Protected Area in South Sinai is an exceptional natural destination that embraces unique environmental and wildlife diversity. Its beauty extends over an area of ​​over 600 square kilometers, surrounded by vast deserts and stunning valleys, making it home to many endangered animals such as gazelles and foxes. Visitors to the reserve can enjoy wonderful safari tours, watch migratory birds, and engage in various activities such as camel riding and camping trips. The Zaranik Protected Area is a natural gem in South Sinai that deserves a visit to enjoy a unique and enjoyable experience in the world of nature and wildlife.</p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/sina/محميه الزرانيق.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+      <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/sina/زرانيق/z1.jpeg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/sina/زرانيق/z2.jpg"  width="370px" onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/sina/زرانيق/z3.jpg"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/sina/زرانيق/z4.jpg"  width="370px" onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides2">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/sina/زرانيق/z1.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/sina/زرانيق/z2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/sina/زرانيق/z3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/sina/زرانيق/z4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption">The Zaranik Protected Area </p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/sina/زرانيق/z1.jpeg" width="150px" onclick="currentSlide2(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/sina/زرانيق/z2.jpg"  width="150px"  onclick="currentSlide2(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/sina/زرانيق/z3.jpg"  width="150px"  onclick="currentSlide2(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/sina/زرانيق/z4.jpg" width="150px"  onclick="currentSlide2(4)">
+        </div>
+      </div>
+    </div>
+
+      <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">90</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+    <br id="wg">
+    <h3 class="placee reveal"> Wadi Gharandel </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> is considered one of the most beautiful valleys in South Sinai Governorate, and tourists regard it as an oasis of natural beauty within the desert, owing to its biological diversity. It is one of the geological and environmental landmarks in Egypt, not limited to South Sinai alone. Additionally, it has been discovered to contain artifacts from the Roman era, including a large number of pottery pieces, bronze coins, and glassware
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/sina/وادي غرندل.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+      <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/sina/غراندل/g1.jpg" width="370px" onclick="openModal3();currentSlide3(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/sina/غراندل/g2.jpg"  width="370px"  onclick="openModal3();currentSlide3(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/sina/غراندل/g3.jpg"  width="370px" onclick="openModal3();currentSlide3(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/sina/غراندل/g4.jpg" width="370px" onclick="openModal3();currentSlide3(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/sina/غراندل/g1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/sina/غراندل/g2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/sina/غراندل/g3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/sina/غراندل/g4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption">  Wadi Gharandel</p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/sina/غراندل/g1.jpg" width="150px"  onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/sina/غراندل/g2.jpg"  width="150px"  onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/sina/غراندل/g3.jpg"  width="150px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/sina/غراندل/g4.jpg" width="150px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+
+      <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">43</div>
+    </div>
+    <!-- End Love -->
+  </div>
+</div>
+<!-- End  Content-->
+<hr class="last-bluehr">
+  <!-- Start Testimonials Section -->
+  <div class="testimonials" id="bluetestimonials">
+    <h2 class="main-title reveal"> Visitors Comments </h2>
+    <div class="container reveal">
+      <div class="box">
+        <img src="avatar/f1.jpg" alt="profile photo">
+        <h3> Noah L</h3>
+        <span class="title"> Coloured Canyon </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          First time at Sinai's Coloured Canyon left me speechless. Vibrant rocks, 
+          endless vistas—time stands still. A must-see for nature enthusiasts.
+          Truly, a must-visit destination for any traveler seeking awe-inspiring beauty."
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f2.jpg" alt="profile photo">
+        <h3> Emma M </h3>
+        <span class="title"> Coloured Canyon </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+          
+        </div>
+        <p>
+          Visiting the Coloured Canyon in Sinai for the first time was an unforgettable experience. 
+          The sheer beauty of it left me utterly stunned. Every twist and turn revealed a new wonder,
+          from the vibrant hues of the rocks to the breathtaking views that seemed to stretch on forever. 
+          It's a place where time slows down, allowing you to soak in every moment and marvel at the wonders of 
+          nature. 
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f3.jpg" alt="profile photo">
+        <h3> Linda F </h3>
+        <span class="title"> Zaranik Protected Area </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          
+        </div>
+        <p>
+          My first visit to the Zaranik Protected Area in Sinai was simply mesmerizing. The sheer beauty
+          of the birds left me in awe. Their vibrant plumage and graceful flight added an enchanting touch 
+          to the serene surroundings. A truly unforgettable experience for any nature lover
+        </p>
+      </div>
+
+
+      <div class="box">
+        <img src="avatar/f4.jpg" alt="profile photo">
+        <h3> Mai Y</h3>
+        <span class="title"> Zaranik Protected Area </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+
+        </div>
+        <p>
+          Stepping into Sinai's Zaranik Protected Area for the first time was a breathtaking encounter with nature. 
+          The sight of exotic bird species I had never seen before left me utterly captivated. Each unique feathered 
+          friend added to the enchantment, making it an unforgettable adventure for any bird enthusiast
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m2.jpg" alt="profile photo">
+        <h3> Ali Q</h3>
+        <span class="title">Wadi Gharandel </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        </div>
+        <p>
+          Exploring Wadi Gharandel for the first time left me utterly enchanted. The sheer beauty of the wadi, 
+          with its captivating landscapes, left me speechless. And the lake—simply breathtaking! It was an experience 
+          that will stay with me forever.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m4.jpg" alt="profile photo">
+        <h3> Oscar T </h3>
+        <span class="title">  Wadi Gharandel </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          My first time at Wadi Gharandel was absolutely breathtaking. The beauty of the wadi took my breath away,
+          with its stunning vistas and tranquil atmosphere. It was a truly unforgettable experience that left me in awe
+          of nature's wonders.
+        </p>
+      </div>
+
+    </div>
+  </div>
+  <!-- End Testimonials Section -->
+
+</body>
+
+<script src="javascript/main.js"> </script>
+
+
+</html> 

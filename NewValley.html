@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en" id="gold">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> New Valley </title>
+  <!-- reset file -->
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- Render All Elements Normally  -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css File -->
+  <link rel="stylesheet" href="css/Cities.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous">
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px" >
+    </a>
+    <nav class="gold">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" >Home</a></li> 
+        <!-- Start Mega Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+        <li><a class="active" href="#">New Valley</a></li> 
+        <!-- Start Drop Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#bd">The Black Desert</a>
+            <a href="#ht">Hibis Temple</a>
+            <a href="#jc">Jara's Cave</a>
+            <a href="#wd">The White Desert</a>
+            <a href="#gt">Ghweita temple</a>
+            <a href="#cm">Crystal Mountain</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<div id="new-valley-landing" class="landing"  >
+    <div class="overlay">
+      <div class="text-landing">
+        <div class="content">
+            <h2> WELCOME TO New Valley </h2>
+            <p> The New Valley Governorate is the south-western part of Egypt that mostly 
+              comprises of the Western Desert that actually is a part of Sahara Desert. It's worth visiting
+              that lets you leave the modern world behind and enjoy the naturally deserted retreat kingdoms of ancient culture and lifestyle.
+          </p>
+        </div>
+      </div> 
+    </div>
+  </div>
+  <!--End landing-->
+
+  <!--Start content-->
+<div class="new-valley city" >
+  <div class="container">
+    <br id="bd">
+    <h3 class="dest-name reveal"> The Black Desert </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>It's named for the presence of a layer of black powder covering its mountains, plateaus, and sands.
+          It boasts enchanting and breathtaking landscapes, especially at sunrise and sunset, as well as under the moonlit nights,
+          rendering this desert as a picturesque canvas for an eco-resort amidst the desert.To the south, beyond the Bahariya oasis
+          lies the Black Desert, an area of black volcanic hills and dolerite deposits.ow all the mountains are spread out for you in
+          an almost straight line along the horizon. We are approaching Sahara Suda, the Black Desert, a favourite safari destination for local tour groups.
+      </p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/new valley/الصحراء السوداء ( جبل المرصوص البركاني).mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/الصحراء السوداء.jpg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/2.jpg"  width="370px" onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/3.jpg"  width="370px" onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/4.jpeg"  width="370px" onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+      <div class="mySlides1">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/الصحراء السوداء.jpg" style="width:100%">
+      </div>
+      <div class="mySlides1">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/2.jpg" style="width:100%">
+      </div>
+      <div class="mySlides1">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/3.jpg" style="width:100%">
+      </div>
+      <div class="mySlides1">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/4.jpeg" style="width:100%">
+      </div>
+
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption"> </p>
+      </div>
+      <div class="caption-container">
+        <p id="caption"> The Black Desert  </p>
+      </div>
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/الصحراء السوداء.jpg" width="150px" onclick="currentSlide1(1)" >
+      </div>
+      <div class="column">
+        <img class="demo" src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/2.jpg"  width="150px"  onclick="currentSlide1(2)" >
+      </div>
+      <div class="column">
+        <img class="demo" src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/3.jpg"  width="150px" onclick="currentSlide1(3)" >
+      </div>
+      <div class="column">
+        <img class="demo" src="photos/الوادي الجديد/الصحراء السوداء ( جبل المرصوص البركاني)/4.jpeg" width="150px"  onclick="currentSlide1(4)">
+      </div>
+    </div>
+    </div>
+
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">187</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="ht">
+    <h3 class="dest-name reveal">Hibis Temple </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Hibis Temple is a symbol of the New Valley Governorate and one of the most significant
+          archaeological landmarks in Egypt. Its name, "Hibis," means "plow" in ancient Egyptian language, 
+          and it is considered the last remnant of the 26th Persian Dynasty. Built during the reign of
+          the Persian king Darius I, its history dates back to the Middle Kingdom around 2100 BCE.
+          The temple represents a combination of several historical eras, including the Pharaonic, Persian, Ptolemaic, and Roman periods.
+        </p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video">
+          <source src="videos/new valley/معبد هيبس.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/الوادي الجديد/معبد هيبس/معبد هيبس 6.jpg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/معبد هيبس/هيبس2.jpeg"  width="370px" onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/معبد هيبس/هيبس4.jpg"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/معبد هيبس/هيبس5.jpeg"  width="370px" onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+  
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+      <div class="mySlides2">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/الوادي الجديد/معبد هيبس/معبد هيبس 6.jpg" style="width:100%">
+      </div>
+      <div class="mySlides2">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/الوادي الجديد/معبد هيبس/هيبس2.jpeg" style="width:100%">
+      </div>
+      <div class="mySlides2">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/الوادي الجديد/معبد هيبس/هيبس4.jpg" style="width:100%">
+      </div>
+      <div class="mySlides2">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/الوادي الجديد/معبد هيبس/هيبس5.jpeg" style="width:100%">
+      </div>
+  
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+  
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption"> Hibis Temple </p>
+      </div>
+  
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/الوادي الجديد/معبد هيبس/معبد هيبس 6.jpg" width="150px" onclick="currentSlide2(1)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/الوادي الجديد/معبد هيبس/هيبس2.jpeg"  width="150px" onclick="currentSlide2(2)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/الوادي الجديد/معبد هيبس/هيبس4.jpg"  width="150px" onclick="currentSlide2(3)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/الوادي الجديد/معبد هيبس/هيبس5.jpeg" width="150px" onclick="currentSlide2(4)">
+      </div>
+    </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">91</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="jc">
+    <h3 class="dest-name reveal"> Jara's Cave </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> A gem nestled in the heart of the Egyptian desert, pulsating with its unique terrain and enchanting rock   
+          formations, an adventure that piques curiosity and draws nature enthusiasts to explore. The cave is      
+          characterized by its narrow tunnels, mysterious passages, and formations of stalactites and stalagmites. 
+          Visiting Gara's Cave offers visitors the opportunity to acquaint themselves with the beauty of nature in the depths of the 
+          Egyptian desert in an adventure-filled and thrilling experience.
+        </p>
+      </div>
+      <div class="video-container"> 
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/new valley/كهف الجاره.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/الوادي الجديد/كهف الجاره/كهف الجارة 1.jpg" width="320px" onclick="openModal3();currentSlide3(1)">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/كهف الجاره/كهف الجارة.jpg"  width="320px" onclick="openModal3();currentSlide3(2)" >
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/كهف الجاره/كهف الجارة2.jpg"   width="320px"  onclick="openModal3();currentSlide3(3)">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/كهف الجاره/كهف الجارة3.jpg"   width="320px" onclick="openModal3();currentSlide3(4)">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/الوادي الجديد/كهف الجاره/كهف الجارة 1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/الوادي الجديد/كهف الجاره/كهف الجارة.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/الوادي الجديد/كهف الجاره/كهف الجارة2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/الوادي الجديد/كهف الجاره/كهف الجارة3.jpg" style="width:100%">
+        </div>
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption">Jara's Cave </p>
+        </div>
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/كهف الجاره/كهف الجارة 1.jpg" width="170px" onclick="currentSlide3(1)" >
+        </div>
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/كهف الجاره/كهف الجارة.jpg" width="170px" onclick="currentSlide3(2)" >
+        </div>
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/كهف الجاره/كهف الجارة2.jpg" width="170px" onclick="currentSlide3(3)" >
+        </div>
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/كهف الجاره/كهف الجارة3.jpg" width="170px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">83</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="wd">
+    <h3  class="dest-name reveal"> The White Desert </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> Get ready to discover the wonders of nature in the White Desert Reserve in the New Valley Governorate,
+          where the splendor of the desert meets the beauty of nature in unique limestone formations. This reserve is distinguished
+           by its rock formations resembling living organisms and plants, adding an unparalleled charm. Enjoy the tranquility and 
+           purity in the pollution-free dry atmosphere, and explore the acacia and palm trees flourishing amidst these rocks, 
+           for a unique and distinctive experience in the heart of the Egyptian desert.
+        </p>
+       </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/new valley/الصحراء البيضاء.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/الوادي الجديد/الصحراء البيضاء/الصحراء البيضاء.jpg" width="320px"  onclick="openModal4();currentSlide4(1)" >
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/الصحراء البيضاء/لصحراء البيضاء1.jpg"  width="320px"  onclick="openModal4();currentSlide4(2)" >
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/الصحراء البيضاء/لصحراء البيضاء2.jpg"   width="320px" onclick="openModal4();currentSlide4(3)" >
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/الصحراء البيضاء/لصحراء البيضاء3.jpg"   width="320px" onclick="openModal4();currentSlide4(4)" >
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal4" class="modal">
+      <span class="close cursor" onclick="closeModal4()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides4">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/الوادي الجديد/الصحراء البيضاء/الصحراء البيضاء.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/الوادي الجديد/الصحراء البيضاء/لصحراء البيضاء1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/الوادي الجديد/الصحراء البيضاء/لصحراء البيضاء2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/الوادي الجديد/الصحراء البيضاء/لصحراء البيضاء3.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides4(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides4(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> The White Desert </p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/الصحراء البيضاء/الصحراء البيضاء.jpg" width="170px"  onclick="currentSlide4(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/الصحراء البيضاء/لصحراء البيضاء1.jpg" width="170px"  onclick="currentSlide4(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/الصحراء البيضاء/لصحراء البيضاء2.jpg" width="170px"  onclick="currentSlide4(3)">
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/الصحراء البيضاء/لصحراء البيضاء3.jpg" width="170px"  onclick="currentSlide4(4)" >
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">46</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+
+    <br id="gt">
+    <h3  class="dest-name reveal"> Ghweita temple</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p  class="reveal">Ghweita, a name that resonates like a distant echo, translates to the “Fortress of Deep Springs. ”
+          Step inside the temple's hall with eight colossal columns—each a monolith of devotion. Their shadows stretch across the ages, as if reaching for eternity.
+          The hypostyle hall, with its intricate carvings, cradles the whispers of pilgrims who sought solace and enlightenment.
+          As the sun paints the temple's walls in hues of gold, imagine the faithful arriving at dawn, bearing lotus blossoms and fragrant incense
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/new valley/معبد الغويطه و طريق درب الأربعين بالوحات الخارجة بمحافظة الوادي الجديد.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة 1.jpg" width="370px" onclick="openModal5();currentSlide5(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة 2.jpg"  width="370px" onclick="openModal5();currentSlide5(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة 3 .jpg"  width="370px"  onclick="openModal5();currentSlide5(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة.jpg"  width="370px" onclick="openModal5();currentSlide5(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal5" class="modal">
+      <span class="close cursor" onclick="closeModal5()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides5">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة 1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides5">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة 2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides5">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة 3 .jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides5">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides5(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides5(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        
+        <div class="caption-container">
+          <p id="caption">  Ghweita temple </p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة 1.jpg" width="150px" onclick="currentSlide5(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة 2.jpg"  width="150px" onclick="currentSlide5(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة 3 .jpg"  width="150px" onclick="currentSlide5(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/معبد الغويطه/معبد الغويطة.jpg" width="150px" onclick="currentSlide5(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">66</div>
+    </div>
+
+    <!-- End Love -->
+
+    <br id="cm">
+    <h3  class="dest-name reveal">  Crystal Mountain</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p  class="reveal">Embark on a magical journey to Crystal Mountain in the New Valley, 
+          where its unique beauty emanates from its diverse rock formations and vibrant colors that captivate the eye.
+          This mountain serves as a haven for gemstone enthusiasts, with its stories and legends adding an unparalleled charm.
+          Crystal Mountain is distinguished by its long history and unique rock formations, and despite the rumors surrounding
+          it about being rich in gemstones, it embraces an unparalleled natural beauty that mesmerizes visitors from all around the world.
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/new valley/جبل الكريستال.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال 2.jpg" width="370px" onclick="openModal6();currentSlide6(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال 3.jpg"  width="370px" onclick="openModal6();currentSlide6(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال.jpg"  width="370px"  onclick="openModal6();currentSlide6(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال1.jpg"  width="370px" onclick="openModal6();currentSlide6(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal6" class="modal">
+      <span class="close cursor" onclick="closeModal6()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides6">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال 2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides6">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال 3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides6">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides6">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال1.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides6(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides6(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> Crystal Mountain </p>
+        </div>
+       
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال 2.jpg" width="150px" onclick="currentSlide6(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال 3.jpg"  width="150px" onclick="currentSlide6(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال.jpg"  width="150px" onclick="currentSlide6(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الوادي الجديد/جبل الكريستال/جبل الكريستال1.jpg" width="150px" onclick="currentSlide6(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">95</div>
+    </div>
+
+    <!-- End Love -->
+
+    
+  </div>
+</div>
+<!-- End  Content-->
+<hr class="last-goldhr">
+<!-- Start Testimonials Section -->
+<div class="testimonials" id="goldtestimonials">
+  <h2 class="main-title reveal"> Visitors Comments </h2>
+  <div class="container reveal">
+    <div class="box">
+      <img src="avatar\f1.jpg" alt="profile photo">
+      <h3> Mia </h3>
+      <span class="title"> St Michaels monastery </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        It is surprising that there is both the White Desert and the Black Desert in Egypt. 
+        Egypt is definitely the only country that combines the opposite things.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\m2.jpg" alt="profile photo">
+      <h3> Jones </h3>
+      <span class="title">Prince Youssef Kamal Palace</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        The nature in Egypt does not truly let you down. You are willing to live in its desert with its lush nature. 
+        So what about the rest of the places?!
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\f2.jpg" alt="profile photo">
+      <h3> Luna </h3>
+      <span class="title"> Dandara temple </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+       
+      </div>
+      <p>
+        Discovering the presence of free and natural crystal in the desert is mind-blowing.
+         I never cease to be amazed the deeper I delve into the places on this site.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\m3.jpg" alt="profile photo">
+      <h3> Charlie</h3>
+      <span class="title">Prince Youssef Kamal Palace</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        The natural formations in Egypt are definitely classified as the most beautiful nature in the world. Man,
+         you will find everything that comes to your mind in Egypt. I thought, I now understand why it is called the mother of the world.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\f5.jpg" alt="profile photo">
+      <h3> Hazel </h3>
+      <span class="title"> St Michaels monastery </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        As a person who studies natural geological formations, I am truly amazed by nature in Egypt and its formations.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\m4.jpg" alt="profile photo">
+      <h3> Justine </h3>
+      <span class="title"> Dandara temple</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        
+      </div>
+      <p>
+        This site has helped me discover many places in Egypt that I had no knowledge of.
+         There are truly many hidden gems in Egypt.
+      </p>
+    </div>
+
+
+    
+
+  </div>
+</div>
+<!-- End Testimonials Section -->
+  </body>
+  <script src="javascript/main.js"> </script>
+
+  <script>
+// Function to open modal for 4th place
+function openModal4() {
+  document.getElementById("myModal4").style.display = "block";
+}
+// Function to close modal for 4th place
+function closeModal4() {
+  document.getElementById("myModal4").style.display = "none";
+}
+// Function to control slides in modal for 4th place
+var slideIndex4 = 1;
+showSlides4(slideIndex4);
+function plusSlides4(n) {
+  showSlides4(slideIndex4 += n);
+}
+function currentSlide4(n) {
+  showSlides4(slideIndex4 = n);
+}
+function showSlides4(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides4");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+  if (n > slides.length) {
+      slideIndex4 = 1;
+  }
+  if (n < 1) {
+      slideIndex4 = slides.length;
+  }
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex4 - 1].style.display = "block";
+  dots[slideIndex4 - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex4 - 1].alt;
+}
+// Function to open modal for 5th place
+function openModal5() {
+  document.getElementById("myModal5").style.display = "block";
+}
+// Function to close modal for 5th place
+function closeModal5() {
+  document.getElementById("myModal5").style.display = "none";
+}
+// Function to control slides in modal for 5th place
+var slideIndex5 = 1;
+showSlides5(slideIndex5);
+function plusSlides5(n) {
+  showSlides5(slideIndex5 += n);
+}
+function currentSlide5(n) {
+  showSlides5(slideIndex5 = n);
+}
+function showSlides5(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides5");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+  if (n > slides.length) {
+      slideIndex5 = 1;
+  }
+  if (n < 1) {
+      slideIndex5 = slides.length;
+  }
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex5 - 1].style.display = "block";
+  dots[slideIndex5 - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex5 - 1].alt;
+}
+// Open the Modal for the 6th place
+function openModal6() {
+    document.getElementById("myModal6").style.display = "block";
+  }
+  // Close the Modal for the 6th place
+  function closeModal6() {
+    document.getElementById("myModal6").style.display = "none";
+  }
+  var slideIndex6 = 1;
+  showSlides6(slideIndex6);
+  // Next/previous controls for the 6th place
+  function plusSlides6(n) {
+    showSlides6(slideIndex6 += n);
+  }
+  // Thumbnail image controls for the 6th place
+  function currentSlide6(n) {
+    showSlides6(slideIndex6 = n);
+  }
+  function showSlides6(n) {
+    var i;
+    var slides = document.getElementsByClassName("mySlides6");
+    var dots = document.getElementsByClassName("demo");
+    if (n > slides.length) {slideIndex6 = 1}
+    if (n < 1) {slideIndex6 = slides.length}
+    for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+    }
+    for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+    }
+    slides[slideIndex6-1].style.display = "block";
+    dots[slideIndex6-1].className += " active";
+  }
+// End  IMAGE SLIDER 
+    </script>
+  </html>

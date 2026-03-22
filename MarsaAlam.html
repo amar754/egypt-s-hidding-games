@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en" id="blue">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marsa Alam</title>
+  <!-- reset file -->
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- Render All Elements Normally  -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css File -->
+  <!-- <link rel="stylesheet" href="css/MarsaAlam.css"> -->
+  <link rel="stylesheet" href="css/Cities.css">
+
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px">
+    </a>
+
+    <nav class="blue">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html"> Home </a></li>
+        <!-- Start Mega Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations<i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+        <li><a class="active" href="#">  Marsa Alam </a></li>
+        <!-- Start Drop Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#abu-dabbab-beach"> Abu Dabbab Beach </a>
+            <a href="#al-nayzak-lake">Al-Nayzak Lake</a>
+            <a href="#ras-hankorab-beach">  Ras Hankorab Beach </a>
+            <a href="#wadi-el-qulaan">  Wadi El Qulaan  </a>
+            <a href="#satayah-marsa-alam"> Satayah Marsa Alam </a>
+          </div>
+        </li>
+        <!-- End Drop Menu -->
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+<!-- Start Landing -->
+<div class="landing edit">
+  <video muted loop autoplay>
+    <source src="videos/marsa-alam/video.mp4" type="video/mp4">
+  </video>
+  <div class="overlay">
+    <div class="text-landing">
+      <div class="content">
+        <h2> Marsa Alam </h2>
+        <p> Skip the crowds! Marsa Alam offers Red Sea bliss - 
+          pristine beaches, dazzling coral reefs, and turquoise waters. 
+          Dive deep, unwind on the shore, or explore the desert. Your Egyptian escape awaits!</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Landing -->
+
+
+<!-- Start  Content-->
+<div class="city">
+  <div class="container">
+    <br id="abu-dabbab-beach">
+    <h3  class="dest-name reveal"> Abu Dabbab Beach </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> Get ready for an exceptional and unique experience in the Maldives of Egypt, where natural beauty and marine diversity converge. Abu Dabbab Beach is characterized by its beautiful scenery and stunning nature that captivates everyone. It is an ideal destination for diving enthusiasts and marine life exploration, especially with the largest gathering of endangered green turtles in the Red Sea</p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/marsa-alam/AbuDabbabBeach/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/marsa-alam/AbuDabbabBeach/0.jpg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/AbuDabbabBeach/00.jpg"  width="370px"  onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/AbuDabbabBeach/000.jpg"  width="370px"  onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/AbuDabbabBeach/0000.jpg"  width="370px"  onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides1">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/marsa-alam/AbuDabbabBeach/0.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/marsa-alam/AbuDabbabBeach/00.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/marsa-alam/AbuDabbabBeach/000.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/marsa-alam/AbuDabbabBeach/0000.jpg" style="width:100%">
+        </div>
+
+       
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> Abu Dabba bBeach</p>
+        </div>
+
+        <div class="caption-container">
+          <p id="caption"> Abu Dabba bBeach</p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/AbuDabbabBeach/0.jpg" width="150px" onclick="currentSlide1(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/AbuDabbabBeach/00.jpg"  width="150px"  onclick="currentSlide1(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/AbuDabbabBeach/000.jpg"  width="150px"  onclick="currentSlide1(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/AbuDabbabBeach/0000.jpg" width="150px" onclick="currentSlide1(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">54</div>
+    </div>
+
+    <!-- End Love -->
+
+
+    <br id="al-nayzak-lake" >
+    <h3 class="dest-name reveal"> Al-Nayzak Lake </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> A celestial legend on Egyptian soil, a magical scene of a lake stretching from the sea with crystal-clear blue waters that are hard to find in any other place in the world. Here lies the Meteorite Lake in Marsa Alam, a legend that tells of a meteorite descending from the sky to the earth, creating that enchantment on a distinct patch of land that is completed by the stunning turquoise waters of Marsa Alam </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/marsa-alam/MeteoriteLake/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/marsa-alam/MeteoriteLake/1.jpg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/MeteoriteLake/2.jpg"  width="370px"  onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/MeteoriteLake/3.jpg"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/MeteoriteLake/4.jpg"  width="370px"  onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides2">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/marsa-alam/MeteoriteLake/1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/marsa-alam/MeteoriteLake/2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/marsa-alam/MeteoriteLake/3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/marsa-alam/MeteoriteLake/4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+
+        <div class="caption-container">
+          <p id="caption"> Al-Nayzak Lake</p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/MeteoriteLake/1.jpg" width="150px" onclick="currentSlide2(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/MeteoriteLake/2.jpg"  width="150px" onclick="currentSlide2(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/MeteoriteLake/3.jpg"  width="150px" onclick="currentSlide2(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/MeteoriteLake/4.jpg" width="150px" onclick="currentSlide2(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">62</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+    <br id="ras-hankorab-beach">
+    <h3  class="dest-name reveal"> Ras Hankorab Beach </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> If you're looking to have a tranquil getaway away from the hustle and bustle of tourist cities, Ras Hankorab Beach is the perfect choice. With its pristine nature, calm crystal-clear waters, and soft sands, it is considered one of the most beautiful beaches in the world. It boasts unique natural, botanical, and environmental features. You can also enjoy swimming, diving, and exploring the stunning marine life </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/marsa-alam/RasHankorabBeach/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/marsa-alam/RasHankorabBeach/1.jpg" width="370px" onclick="openModal3();currentSlide3(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/RasHankorabBeach/2.jpg"  width="370px" onclick="openModal3();currentSlide3(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/RasHankorabBeach/3.jpg"  width="370px"  onclick="openModal3();currentSlide3(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/RasHankorabBeach/4.jpg"  width="370px" onclick="openModal3();currentSlide3(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/marsa-alam/RasHankorabBeach/1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/marsa-alam/RasHankorabBeach/2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/marsa-alam/RasHankorabBeach/3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/marsa-alam/RasHankorabBeach/4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+
+        <div class="caption-container">
+          <p id="caption"> Ras Hankorab Beach</p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/RasHankorabBeach/1.jpg" width="150px" onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/RasHankorabBeach/2.jpg"  width="150px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/RasHankorabBeach/3.jpg"  width="150px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/RasHankorabBeach/4.jpg" width="150px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">37</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+
+    <br id="wadi-el-qulaan">
+    <h3  class="dest-name reveal"> Wadi El Qulaan </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> One of the best attractions on the Red Sea, which remains an untouched area without concrete buildings. Its construction relies on wood, tree trunks, and palm trees. In addition to the beauty of its beaches, soft white sands, and clear waters, you can enjoy marine activities such as diving and snorkeling. It's also a suitable place for camping enthusiasts  </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/marsa-alam/WadiElQulaan/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/marsa-alam/WadiElQulaan/1.jpg" width="370px" onclick="openModal4();currentSlide4(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/WadiElQulaan/2.jpg"  width="370px" onclick="openModal4();currentSlide4(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/WadiElQulaan/3.jpg"  width="370px"  onclick="openModal4();currentSlide4(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/WadiElQulaan/4.jpeg"  width="370px" onclick="openModal4();currentSlide4(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal4" class="modal">
+      <span class="close cursor" onclick="closeModal4()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides4">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/marsa-alam/WadiElQulaan/1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/marsa-alam/WadiElQulaan/2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/marsa-alam/WadiElQulaan/3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/marsa-alam/WadiElQulaan/4.jpeg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides4(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides4(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Wadi El-Qulaan</p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/WadiElQulaan/1.jpg" width="170px"  onclick="currentSlide4(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/WadiElQulaan/2.jpg" width="170px"  onclick="currentSlide4(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/WadiElQulaan/3.jpg" width="170px"  onclick="currentSlide4(3)">
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/WadiElQulaan/4.jpeg" width="170px"  onclick="currentSlide4(4)" >
+        </div>
+      </div>
+    </div>
+    
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">29</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+
+    <br id="satayah-marsa-alam">
+    <h3  class="dest-name reveal"> Satayah Marsa Alam </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>   If you're a fan of diving and marine exploration, you must visit Sataya in Marsa Alam, which guarantees you an exceptional experience. In addition to the unique and enchanting marine beauty of this area, it is home to the largest gathering of spinner dolphins in the Red Sea, offering you an unparalleled opportunity to get close to these magnificent creatures and interact with them, providing you with a magical experience</p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/marsa-alam/SatayahMarsaAlam/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/marsa-alam/SatayahMarsaAlam/0.jpg" width="370px" onclick="openModal5();currentSlide5(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/SatayahMarsaAlam/0000.jpg"  width="370px" onclick="openModal5();currentSlide5(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/SatayahMarsaAlam/2.jpg"  width="370px"  onclick="openModal5();currentSlide5(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/marsa-alam/SatayahMarsaAlam/3.jpg"  width="370px" onclick="openModal5();currentSlide5(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal5" class="modal">
+      <span class="close cursor" onclick="closeModal5()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides5">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/marsa-alam/SatayahMarsaAlam/0.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides5">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/marsa-alam/SatayahMarsaAlam/0000.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides5">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/marsa-alam/SatayahMarsaAlam/2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides5">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/marsa-alam/SatayahMarsaAlam/3.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides5(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides5(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Satayah Marsa Alam</p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/SatayahMarsaAlam/0.jpg" width="150px" onclick="currentSlide5(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/SatayahMarsaAlam/0000.jpg"  width="150px" onclick="currentSlide5(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/SatayahMarsaAlam/2.jpg"  width="150px" onclick="currentSlide5(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/marsa-alam/SatayahMarsaAlam/3.jpg" width="150px" onclick="currentSlide5(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">64</div>
+    </div>
+
+    <!-- End Love -->
+  </div>
+ 
+</div>
+<!-- End  Content-->
+<hr class="last-bluehr">
+  <!-- Start Testimonials Section -->
+  <div class="testimonials" id="bluetestimonials">
+    <h2 class="main-title"> Visitors Comments </h2>
+    <div class="container reveal">
+      <div class="box">
+        <img src="avatar/f3.jpg" alt="profile photo">
+        <h3> Alanda </h3>
+        <span class="title"> Abu Dabbab Beach</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          Beautiful beach - dive & snorkling center. Two great reefs, clean warm water.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m3.jpg" alt="profile photo">
+        <h3> Nicholas </h3>
+        <span class="title"> Al-Nayzak Lake </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+          
+        </div>
+        <p>
+          The place in the middle of no where and kind of wild.
+          The nature is unique and people said this structure happened due to meteor strick this part.
+          It's very nice to swim there and it's special experiment.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f4.jpg" alt="profile photo">
+        <h3> Kasia </h3>
+        <span class="title"> Al-Nayzak Lake </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          
+        </div>
+        <p>
+          Amazing coral reef, giant turtles, sand and waves.... safe for swimming and snorkelling. What do you need more? I love this place!
+        </p>
+      </div>
+
+
+      <div class="box">
+        <img src="avatar/m5.jpg" alt="profile photo">
+        <h3> Ali </h3>
+        <span class="title"> Ras Hankorab Beach</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+         
+        </div>
+        <p>
+          Its a nice sandy beach to visit for snorkeling and diving, the reefs are grate there lots of see life the children enjoyed it so much as there it has a deep and a shallow water reefs I will visit again.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m2.jpg" alt="profile photo">
+        <h3> Andrew </h3>
+        <span class="title"> Ras Hankorab Beach</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        </div>
+        <p>
+          The most beautiful house reef in Marsa Alam which perfectly matches snorkeling activity lovers..
+          I really enjoyed it to the max.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f5.jpg" alt="profile photo">
+        <h3> Thalia </h3>
+        <span class="title"> Wadi El-Qulaan</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          A magical place of snow-white sandy beach with an unbelievable variety of mangroves.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f2.jpg" alt="profile photo">
+        <h3> Julie </h3>
+        <span class="title"> Wadi El-Qulaan </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          My lovely favourite destination ever all Marsa Alam is amazing way better than Maldives specifically the snorkelling
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f1.jpg" alt="profile photo">
+        <h3> 	Gina </h3>
+        <span class="title"> Wadi El-Qulaan</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          It wa a perfect place an the view was fantastic. We saw mangalof tree which its age over 150 years the view was very good i felt that i’m in Maldives
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m4.jpg" alt="profile photo">
+        <h3> Gino </h3>
+        <span class="title"> Satayah Marsa Alam</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          A great day trip at Satayh “ Dolphin Reef “ from Marsa Alam to have an experience of snorkelling and seeing a group of 60 – 80 dolphins will dance in front of your eyes and playing with these amazing animals, and enjoy the delicious prepared lunch by the onboard your boat before getting back to your hotel.
+        </p>
+      </div>
+
+    </div>
+  </div>
+  <!-- End Testimonials Section -->
+
+</body>
+
+<script src="javascript/main.js"> </script>
+
+<script>
+//Start  IMAGE SLIDER 
+
+// Function to open modal for 4th place
+function openModal4() {
+  document.getElementById("myModal4").style.display = "block";
+}
+
+// Function to close modal for 4th place
+function closeModal4() {
+  document.getElementById("myModal4").style.display = "none";
+}
+
+// Function to control slides in modal for 4th place
+var slideIndex4 = 1;
+showSlides4(slideIndex4);
+
+function plusSlides4(n) {
+  showSlides4(slideIndex4 += n);
+}
+
+function currentSlide4(n) {
+  showSlides4(slideIndex4 = n);
+}
+
+function showSlides4(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides4");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+
+  if (n > slides.length) {
+      slideIndex4 = 1;
+  }
+  if (n < 1) {
+      slideIndex4 = slides.length;
+  }
+
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+
+  slides[slideIndex4 - 1].style.display = "block";
+  dots[slideIndex4 - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex4 - 1].alt;
+}
+
+
+// Function to open modal for 5th place
+function openModal5() {
+  document.getElementById("myModal5").style.display = "block";
+}
+
+// Function to close modal for 5th place
+function closeModal5() {
+  document.getElementById("myModal5").style.display = "none";
+}
+
+// Function to control slides in modal for 5th place
+var slideIndex5 = 1;
+showSlides5(slideIndex5);
+
+function plusSlides5(n) {
+  showSlides5(slideIndex5 += n);
+}
+
+function currentSlide5(n) {
+  showSlides5(slideIndex5 = n);
+}
+
+function showSlides5(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides5");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+
+  if (n > slides.length) {
+      slideIndex5 = 1;
+  }
+  if (n < 1) {
+      slideIndex5 = slides.length;
+  }
+
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+
+  slides[slideIndex5 - 1].style.display = "block";
+  dots[slideIndex5 - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex5 - 1].alt;
+}
+// End  IMAGE SLIDER 
+</script>
+
+</html> 

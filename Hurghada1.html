@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en" id="blue">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hurghada</title>
+  <!-- reset file -->
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- Render All Elements Normally  -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css File -->
+  <!-- <link rel="stylesheet" href="css/Hurghada1.css"> -->
+  <link rel="stylesheet" href="css/Cities.css">
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px">
+    </a>
+    <nav class="blue">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" > Home </a></li>
+        <!-- Start Mega Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn"> Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <!-- Start Drop Menu -->
+        <li><a class="active" href="#">  Hurghada </a></li>
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#mini-egypt-park">Mini Egypt Park </a>
+            <a href="#hurghada-aquarium"> Hurghada Aquarium</a>
+            <a href="#sand-museum">  Sand Museum </a>
+          </div>
+        </li>
+        <!-- End Drop Menu -->
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+<!-- Start Landing -->
+<div class="landing" id="hurghada-landing">
+  <div class="overlay">
+    <div class="text-landing">
+      <div class="content">
+        <h2> Hurghada </h2>
+        <p> Craving a beach paradise? Hurghada, Egypt stuns with turquoise waters, coral reefs, and luxurious resorts. Dive into adventure or explore the old town's charm. From vibrant nightlife to world-class diving, Hurghada offers sunshine nearly year-round. Escape the ordinary, explore the extraordinary in Hurghada!</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Landing -->
+
+<!-- Start  Content-->
+<div class="city">
+  <div class="container">
+    <br id="mini-egypt-park">
+    <h3  class="dest-name reveal"> Mini Egypt Park </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Have you ever thought that you could explore all of Egypt's famous landmarks in one place without the need to travel far? Mini Egypt in Hurghada offers a perfect opportunity to enjoy this unique and fascinating tour through a collection of detailed miniatures of these ancient landmarks</p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/redsea/hurghada/MiniEgyptPark.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+    
+    <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/redsea/hurghada/MiniEgyptPark/1.jpg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/redsea/hurghada/MiniEgyptPark/2.jpg"  width="370px"  onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/redsea/hurghada/MiniEgyptPark/3.jpg"  width="370px"  onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/redsea/hurghada/MiniEgyptPark/4.jpg"  width="370px"  onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides1">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/redsea/hurghada/MiniEgyptPark/1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/redsea/hurghada/MiniEgyptPark/2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/redsea/hurghada/MiniEgyptPark/3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/redsea/hurghada/MiniEgyptPark/4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+        <!-- Start Caption text -->
+        <div class="caption-container">
+        <p id="caption"> Mini Egypt Park</p>
+      </div>
+
+      <div class="caption-container">
+        <p id="caption"> Mini Egypt Park</p>
+      </div>
+      <!-- End Caption text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/MiniEgyptPark/1.jpg" width="150px" onclick="currentSlide1(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/MiniEgyptPark/2.jpg"  width="150px"  onclick="currentSlide1(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/MiniEgyptPark/3.jpg"  width="150px"  onclick="currentSlide1(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/MiniEgyptPark/4.jpg" width="150px" onclick="currentSlide1(4)">
+        </div>
+      </div>
+    </div>
+    
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">77</div>
+    </div>
+
+    <!-- End Love -->
+
+
+    <br id="hurghada-aquarium" >
+    <h3 class="dest-name reveal"> Hurghada Aquarium </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>A wonderful place that provides you with the opportunity to explore the amazing world underwater, and allows you to interact with and learn about marine creatures. It houses a large collection of dolphins, sharks, and fantastic marine creatures, including aquatic fish and plants</p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/redsea/hurghada/HurghadaAquarium.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+    
+    <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/redsea/hurghada/HurghadaAquarium/1.jpg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/redsea/hurghada/HurghadaAquarium/2.jpg"  width="370px"  onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/redsea/hurghada/HurghadaAquarium/3.jpg"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/redsea/hurghada/HurghadaAquarium/4.jpg"  width="370px"  onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides2">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/redsea/hurghada/HurghadaAquarium/1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/redsea/hurghada/HurghadaAquarium/2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/redsea/hurghada/HurghadaAquarium/3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/redsea/hurghada/HurghadaAquarium/4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+
+        <!-- Start Caption text -->
+        <div class="caption-container">
+          <p id="caption"> Hurghada Aquarium</p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/HurghadaAquarium/1.jpg" width="150px" onclick="currentSlide2(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/HurghadaAquarium/2.jpg"  width="150px" onclick="currentSlide2(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/HurghadaAquarium/3.jpg"  width="150px" onclick="currentSlide2(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/HurghadaAquarium/4.jpg" width="150px" onclick="currentSlide2(4)">
+        </div>
+      </div>
+    </div>
+    
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">90</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+    <br id="sand-museum">
+    <h3  class="dest-name reveal"> Sand Museum </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>The Sand Museum in Hurghada showcases Egyptian heritage through intricate sand art, featuring legendary figures and historical icons like Hitler and Napoleon Bonaparte. Greek and Indian myths intertwine with ancient Egyptian kings, creating a diverse and captivating display. With 12,000 tons of sand used to craft these remarkable statues, visiting the museum promises a unique and unforgettable experience in exploring myths and history.</p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/redsea/hurghada/SandCity.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+    
+    <!-- Images used to open the lightbox -->
+    <div class="row  blue-row">
+      <div class="column">
+        <img src="photos/redsea/hurghada/SandMuseum/1.jpg" width="370px" onclick="openModal3();currentSlide3(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/redsea/hurghada/SandMuseum/2.jpg"  width="370px" onclick="openModal3();currentSlide3(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/redsea/hurghada/SandMuseum/3.jpg"  width="370px"  onclick="openModal3();currentSlide3(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/redsea/hurghada/SandMuseum/4.jpg"  width="370px" onclick="openModal3();currentSlide3(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/redsea/hurghada/SandMuseum/1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/redsea/hurghada/SandMuseum/2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/redsea/hurghada/SandMuseum/3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/redsea/hurghada/SandMuseum/4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Start Caption text -->
+        <div class="caption-container">
+          <p id="caption"> Sand Museum</p>
+        </div>
+        <!-- End Caption text -->
+
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/SandMuseum/1.jpg" width="150px" onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/SandMuseum/2.jpg"  width="150px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/SandMuseum/3.jpg"  width="150px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/redsea/hurghada/SandMuseum/4.jpg" width="150px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+    
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">43</div>
+    </div>
+
+    <!-- End Love -->
+  </div>
+
+</div>
+<!-- End  Content-->
+<hr class="last-bluehr">
+  <!-- Start Testimonials Section -->
+  <div class="testimonials" id="goldtestimonials">
+    <h2 class="main-title"> Visitors Comments </h2>
+    <div class="container reveal">
+      <div class="box">
+        <img src="avatar/f3.jpg" alt="profile photo">
+        <h3> Mari </h3>
+        <span class="title"> Hurghada Aquarium</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          Good for any type of groups. Good services, nice animals collections.
+          Good decorations and it was really organized
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m3.jpg" alt="profile photo">
+        <h3> George </h3>
+        <span class="title"> Sand City </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+          
+        </div>
+        <p>
+          Beautiful unique place to visit for a change of scenery. All sculptures are made from water and sand only, and sometimes you can see the artists working on them.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f4.jpg" alt="profile photo">
+        <h3> Soha </h3>
+        <span class="title"> Sand City </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          
+        </div>
+        <p>
+          Amazing what they have created from sand and to watch someone at work.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f2.jpg" alt="profile photo">
+        <h3> Dina </h3>
+        <span class="title"> Hurghada Aquarium </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          I particularly enjoyed the Shark Tunnel, which allows visitors to walk through a tank filled with sharks and other large fish. It was an amazing experience to be surrounded by these creatures, and it really gave me a sense of the diversity and beauty of the Red Sea's marine life.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f1.jpg" alt="profile photo">
+        <h3> Sara </h3>
+        <span class="title"> Mini Egypt Park</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          As soon as you enter the park, you get into a tiny world with landmarks and scenes from ancient and modern Egypt. The attention to detail in the miniatures is truly impressive. For a single visit, the park is great! The experience will be truly enjoyable for everyone:)
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m4.jpg" alt="profile photo">
+        <h3> John </h3>
+        <span class="title"> Sand Museum</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          This little known outdoor museum near Hurghada was amazing. The sand sculptures were amazing, from Greek and Egyptian gods to Disney and Marvel characters. We spoke to one of the sculptors who was working on one of his new pieces. You can have a ride on a baby camel which was an experience
+        </p>
+      </div>
+    </div>
+  </div>
+  <!-- End Testimonials Section -->
+
+</body>
+<script src="javascript/main.js"> </script>
+</html> 

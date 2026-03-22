@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" id="gold">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Giza </title>
+        <!-- reset file -->
+        <link rel="stylesheet" href="css/reset.css">
+        <!-- Render All Elements Normally  -->
+          <link rel="stylesheet" href="css/normalize.css">
+        <!-- Font Awesome Icons -->
+          <link rel="stylesheet" href="css/all.min.css">
+        <!-- css File -->
+        <link rel="stylesheet" href="css/Cities.css">
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous">
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px" >
+    </a>
+
+    <nav class="gold">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" >Home</a></li> 
+        <!-- Start Mega Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn"> Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <li><a class="active" href="#">Giza</a></li> 
+        <!-- Start Drop Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#op"> Al-Orman Park</a>
+            <a href="#cv">The Cosmic Village</a>
+            <a href="#hv">Harraniya Village</a>
+          </div>
+        </li>
+        <!-- End Drop Menu -->
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+<!-- <div class="cont">
+  <label class="switch">
+    <input type="checkbox" onclick="toggleDarkMode()">
+    <span class="slider round"></span>
+  </label>
+</div> -->
+<!--start landing-->
+<div id="giza-landing" class="landing"  >
+    <div class="overlay">
+      <div class="text-landing">
+        <div class="content">
+            <h2> WELCOME TO Giza </h2>
+            <p> Giza, a name that resonates with mystery and grandeur, is a place where ancient secrets whisper through 
+              the sands of time. Nestled on the west bank of the majestic Nile River, just a stone’s throw away from modern Cairo, Giza holds
+              a timeless allure that transcends centuries.
+          </p>
+        </div>
+      </div> 
+    </div>
+  </div>
+  <!--End landing-->
+
+  <!--Start content-->
+<div class="giza city" >
+  <div class="container">
+    <br id="op">
+    <h3 class="placee reveal"> Al-Orman Park</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Al-Orman park is one of the most beautiful tourist attractions in Cairo,
+          and it is one of the largest botanical gardens in the world. Established during the 
+          reign of Khedive Ismail in 1875, the park is home to numerous plants, including 
+          approximately 600 species of ancient trees and plants that have been beautifully 
+          and professionally landscaped, giving the park a stunning appearance. It also
+          features many beautiful water fountains, bridges, and walking paths. Located in 
+          Giza Governorate, it sits opposite to the Giza Zoo
+        </p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/giza/حديقة الاورمان.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان 2.jpg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان 3 .jpg"  width="370px" onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان 4.jpg"  width="370px" onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان.jpg"  width="370px" onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+      <div class="mySlides1">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان 2.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان 3 .jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان 4.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان.jpg" style="width:100%">
+      </div>
+
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption">Al-Orman Park </p>
+      </div>
+
+      <div class="caption-container">
+        <p id="caption">Al-Orman Park</p>
+      </div>
+
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان 2.jpg" width="150px" onclick="currentSlide1(1)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان 3 .jpg"  width="150px"  onclick="currentSlide1(2)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان 4.jpg"  width="150px" onclick="currentSlide1(3)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/الجيزة/حديقة الاورمان/حديقة الاورمان.jpg" width="150px"  onclick="currentSlide1(4)">
+      </div>
+    </div>
+    </div>
+
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">47</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="cv">
+    <h3 class="placee reveal"> The Cosmic Village </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>In the Cosmic Village, you'll be able to take a tour of Egypt's most significant historical 
+          landmarks in less than half an hour. You can head to Alexandria to see its most prominent attractions, 
+          then wander among the pyramids of Giza. You'll stroll through the most beautiful Pharaonic temples in 
+          Luxor and Aswan cities. You can do all of this because this village provides highly realistic miniature
+          models of Egypt's key landmarks. These miniature models have been designed by world-renowned architects to 
+          be incredibly accurate and lifelike representations of the real monuments
+          </p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video">
+          <source src="videos/giza/القرية الكونية.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/الجيزة/القرية الكونية/القرية الكونية 3.jpg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الجيزة/القرية الكونية/القرية الكونية 4.jpg"  width="370px" onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الجيزة/القرية الكونية/القرية الكونية.2.jpg"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/الجيزة/القرية الكونية/القرية الكونية.jpg"  width="370px" onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+  
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+  
+      <div class="mySlides2">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/الجيزة/القرية الكونية/القرية الكونية 3.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/الجيزة/القرية الكونية/القرية الكونية 4.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/الجيزة/القرية الكونية/القرية الكونية.2.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/الجيزة/القرية الكونية/القرية الكونية.jpg" style="width:100%">
+      </div>
+  
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+  
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption">  The Cosmic Village </p>
+      </div>
+  
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/الجيزة/القرية الكونية/القرية الكونية 3.jpg" width="150px" onclick="currentSlide2(1)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/الجيزة/القرية الكونية/القرية الكونية 4.jpg"  width="150px" onclick="currentSlide2(2)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/الجيزة/القرية الكونية/القرية الكونية.2.jpg"  width="150px" onclick="currentSlide2(3)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/الجيزة/القرية الكونية/القرية الكونية.jpg" width="150px" onclick="currentSlide2(4)">
+      </div>
+    </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">121</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="hv">
+    <h3 class="placee reveal"> Harraniya Village </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p  class="reveal">Harraniya Village, located in Giza Governorate, is where ancient Egyptian art history
+          meets contemporary creativity in one place. Egyptian artists work on printing their creations inspired
+          by the nature of their village on beautifully decorated carpets, which at first glance, one cannot 
+          imagine to be handmade and entirely from natural materials.One of the most famous villages in the 
+          manufacture of handmade carpets and kilims in Giza, Egypt. The most beautiful places and cultural
+          tourist attractions with an artistic following in Egypt.
+        </p>
+      </div>
+      <div class="video-container"> 
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/giza/قرية الحرانية.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/الجيزة/قرية الحرانية/قرية الحرانية 3.jpeg" width="370px" onclick="openModal3();currentSlide3(1)">
+      </div>
+      <div class="column">
+        <img src="photos/الجيزة/قرية الحرانية/قرية الحرانية 4.jpeg"  width="370px" onclick="openModal3();currentSlide3(2)" >
+      </div>
+      <div class="column">
+        <img src="photos/الجيزة/قرية الحرانية/قرية الحرانية.jpeg"   width="370px"  onclick="openModal3();currentSlide3(3)">
+      </div>
+      <div class="column">
+        <img src="photos/الجيزة/قرية الحرانية/قرية الحرانية5.jpeg"   width="370px" onclick="openModal3();currentSlide3(4)">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/الجيزة/قرية الحرانية/قرية الحرانية 3.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/الجيزة/قرية الحرانية/قرية الحرانية 4.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/الجيزة/قرية الحرانية/قرية الحرانية.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/الجيزة/قرية الحرانية/قرية الحرانية5.jpeg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> Harraniya Village </p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/الجيزة/قرية الحرانية/قرية الحرانية 3.jpeg" width="150px" onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الجيزة/قرية الحرانية/قرية الحرانية 4.jpeg" width="150px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الجيزة/قرية الحرانية/قرية الحرانية.jpeg" width="150px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/الجيزة/قرية الحرانية/قرية الحرانية5.jpeg" width="150px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">34</div>
+    </div>
+    <!-- End Love -->
+
+    
+  </div>
+</div>
+<!-- End  Content-->
+
+<hr class="last-goldhr">
+<!-- Start Testimonials Section -->
+<div class="testimonials" id="goldtestimonials">
+  <h2 class="main-title reveal"> Visitors Comments </h2>
+  <div class="container reveal">
+    <div class="box">
+      <img src="avatar/f1.jpg" alt="profile photo">
+      <h3> Florence </h3>
+      <span class="title"> Al-Harraniya Village</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          wait a moment!  I have thought all my life that Giza only contains the pyramids,
+          but these places were a shocking surprise to me.
+        </p>
+    </div>
+
+    
+    <div class="box">
+      <img src="avatar\m2.jpg" alt="profile photo">
+      <h3> Smith </h3>
+      <span class="title"> Al-Harraniya Village </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star empty"></i>
+        
+      </div>
+      <p>
+        Al-Harraniya Village is just a piece of art, where the dedication and precision in making handmade carpets
+        is something truly wonderful. I plan to visit it and practice this work next year.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\f3.jpg" alt="profile photo">
+      <h3> Evelyn </h3>
+      <span class="title"> Cosmic Village </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        
+      </div>
+      <p>
+        The Cosmic Village is truly a beautiful place where you can see Egypt’s tourist attractions along the Nile River
+        from north to south by taking you on an imaginary journey that shows you all of Egypt’s unique monuments and places.  
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\m3.jpg" alt="profile photo">
+      <h3> Johnson</h3>
+      <span class="title"> Orman Park</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+      </div>
+      <p>
+        Orman park is a quiet and charming place that suits you on vacation to relieve your nerves from the stresses of life.
+      </p>
+    </div>
+  </div>
+</div>
+<!-- End Testimonials Section -->
+</body>
+
+<script src="javascript/main.js"> </script>
+</html>

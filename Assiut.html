@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en" id="gold">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Assuit </title>
+  <!-- reset file -->
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- Render All Elements Normally  -->
+  <link rel="stylesheet" href="css/normalize.css">
+   <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css File -->
+  <!-- <link rel="stylesheet" href="css/Assiut.css"> -->
+  <link rel="stylesheet" href="css/Cities.css">
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px">
+    </a>
+
+    <nav class="gold">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" > Home </a></li>
+
+         <!-- Start Mega Menu -->
+         
+         <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <li><a class="active" href="#">  Assiut </a></li>
+        <!-- Start Drop Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#alexan-palace"> ALexan Pasha Palace </a>
+            <a href="#drunka-monastery"> Drunka Monastery </a>
+            <a href="#tadros-monastery">  Monastery of Prince Tadros Al-Shattabi </a>
+            <a href="#muharraq-monastery">  Muharraq Monastery  </a>
+          </div>
+        </li>
+        <!-- End Drop Menu -->
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+<!-- Start Landing -->
+<div class="landing edit gold-landing">
+  <video autoplay muted loop >
+    <source src="videos/Assiut/video.mp4">
+  </video>
+  <div class="overlay">
+    <div class="text-landing">
+      <div class="content">
+        <h2> Assiut </h2>
+        <p> Assiut, a captivating city in Upper Egypt, promises an enriching adventure for tourists seeking a blend of history, culture, and natural beauty.  Immerse yourself in a bygone era exploring ancient sites, marvel at architectural wonders, and be touched by the spiritual significance of its landmarks.  </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Landing -->
+
+
+<!-- Start  Content-->
+<div class="city">
+  <div class="container">
+    <br id="alexan-palace">
+    <h3  class="dest-name reveal"> ALexan Pasha Palace </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> Step back in time and explore Asyut, a 19th-century Egyptian gem.  Journey to the grand Alexan Palace, a riverside mansion built in 1910.  This architectural wonder is soon to be Egypt's newest museum, showcasing Asyut's rich history.  Walk the halls of this grand European-style palace and imagine the lives of the wealthy Alexan family.  This historic landmark is a must-see for any visitor to Egypt! </p>
+      </div>
+      <div class="video-container reveal">
+        <video  controls autoplay muted loop class="bg-video">
+          <source src="videos/Assiut/AlexanPashaPalace/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Assiut/AlexanPashaPalace/0.jpg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/AlexanPashaPalace/00.jpg"  width="370px"  onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/AlexanPashaPalace/0000.jpg"  width="370px"  onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/AlexanPashaPalace/3.jpg"  width="370px"  onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides1">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Assiut/AlexanPashaPalace/0.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Assiut/AlexanPashaPalace/00.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Assiut/AlexanPashaPalace/0000.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Assiut/AlexanPashaPalace/3.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Alexan Pasha Palace </p>
+        </div>
+        <!-- End Text Caption -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Assiut/AlexanPashaPalace/0.jpg" width="150px" onclick="currentSlide1(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/AlexanPashaPalace/00.jpg"  width="150px"  onclick="currentSlide1(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/AlexanPashaPalace/0000.jpg"  width="150px"  onclick="currentSlide1(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/AlexanPashaPalace/3.jpg" width="150px" onclick="currentSlide1(4)">
+        </div>
+
+        
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">114</div>
+    </div>
+
+    <!-- End Love -->
+
+
+    <br id="drunka-monastery" >
+    <h3 class="dest-name reveal"> Drunka Monastery </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> Immerse yourself in history and faith at the Dronka Monastery, a place believed to be visited by the Holy Family on their journey through Egypt. Explore the ancient Cave Church, built in the 1st century AD, and experience the deep spirituality of this monastery. With a rich history dating back to the 4th century, Dronka offers a glimpse into the life of monks who once copied books here. Don't miss this opportunity to connect with history and religion at the beautiful Dronka Monastery. </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/Assiut/DrnakaMonastery/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Assiut/DrnakaMonastery/0.png" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/DrnakaMonastery/1.png"  width="370px"  onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/DrnakaMonastery/3.png"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/DrnakaMonastery/4.png"  width="370px"  onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides2">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Assiut/DrnakaMonastery/0.png" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Assiut/DrnakaMonastery/1.png" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Assiut/DrnakaMonastery/3.png" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Assiut/DrnakaMonastery/4.png" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Drunka Monastery </p>
+        </div>
+        <!-- End Text Caption -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Assiut/DrnakaMonastery/0.png" width="150px" onclick="currentSlide2(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/DrnakaMonastery/1.png"  width="150px" onclick="currentSlide2(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/DrnakaMonastery/3.png"  width="150px" onclick="currentSlide2(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/DrnakaMonastery/4.png" width="150px" onclick="currentSlide2(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">62</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+    <br id="tadros-monastery">
+    <h3  class="dest-name reveal"> Monastery of Prince Tadros Al-Shattabi </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> Have you heard the whispers of a fearless saint who battled a monstrous dragon?  Journey to the heart of Egypt and discover the legend of Prince Tadros at the Monastery of Mystery!
+
+          Local tales speak of a heroic prince blessed by God, brought back to life not once, but three times!  Explore the ancient monastery, shrouded in intrigue, and delve into the captivating story of Prince Tadros.  Was he a real warrior saint or a mythical figure?  Separate fact from folklore and embark on your own spiritual adventure!  </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/3.png" width="370px" onclick="openModal3();currentSlide3(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/2.png"  width="370px" onclick="openModal3();currentSlide3(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/6.png"  width="370px"  onclick="openModal3();currentSlide3(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/1.png"  width="370px" onclick="openModal3();currentSlide3(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/3.png" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/2.png" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/6.png" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/1.png" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Monastery of Prince Tadros Al-Shattabi </p>
+        </div>
+        <!-- End Text Caption -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/3.png" width="150px" onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/2.png"  width="150px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/6.png"  width="150px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/MonasteryofPrinceTadrosAl-Shattabi/1.png" width="150px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">48</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+
+    <br id="muharraq-monastery">
+    <h3  class="dest-name reveal"> Muharraq Monastery </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> Believed to be founded by the Holy Family, this ancient site boasts the title of the oldest monastery in the world. Explore the Church of Al Azraa, built over a cave where Mary and Jesus are said to have resided. Witness centuries of Christian history through its icons and architecture, including the Church of St. George adorned with stunning artwork. Don't miss this pilgrimage destination in Egypt's Nile Valley! </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/Assiut/MuharraqMonastery/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Assiut/MuharraqMonastery/1.jpg" width="370px" onclick="openModal4();currentSlide4(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/MuharraqMonastery/2.jpg"  width="370px" onclick="openModal4();currentSlide4(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/MuharraqMonastery/3.jpg"  width="370px"  onclick="openModal4();currentSlide4(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Assiut/MuharraqMonastery/4.png"  width="370px" onclick="openModal4();currentSlide4(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal4" class="modal">
+      <span class="close cursor" onclick="closeModal4()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides4">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Assiut/MuharraqMonastery/1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Assiut/MuharraqMonastery/2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Assiut/MuharraqMonastery/3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Assiut/MuharraqMonastery/4.png" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides4(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides4(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Muharraq Monastery </p>
+        </div>
+        <!-- End Text Caption -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Assiut/MuharraqMonastery/1.jpg" width="150px" onclick="currentSlide4(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/MuharraqMonastery/2.jpg"  width="150px" onclick="currentSlide4(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/MuharraqMonastery/3.jpg"  width="150px" onclick="currentSlide4(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Assiut/MuharraqMonastery/4.png" width="150px" onclick="currentSlide4(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3"> 42 </div>
+    </div>
+
+    <!-- End Love -->
+  </div>
+ 
+</div>
+<!-- End  Content-->
+<hr class="last-goldhr">
+  <!-- Start Testimonials Section -->
+  <div class="testimonials" id="goldtestimonials">
+    <h2 class="main-title"> Visitors Comments </h2>
+    <div class="container reveal">
+      <div class="box">
+        <img src="avatar/f3.jpg" alt="profile photo">
+        <h3> Sandra </h3>
+        <span class="title"> Alexan Pasha Palace</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          The palace is an architectural masterpiece in the literal sense and its design is amazing.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m3.jpg" alt="profile photo">
+        <h3> George </h3>
+        <span class="title"> ALexan Pasha Palace </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+          
+        </div>
+        <p>
+          Alexan Pasha Palace is one of a kind. I enjoyed visiting it and the photography there is amazing.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f4.jpg" alt="profile photo">
+        <h3> Mari </h3>
+        <span class="title"> Drunka Monastery </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          
+        </div>
+        <p>
+          Beautiful monastery in the middle of the desert
+        </p>
+      </div>
+
+
+      <div class="box">
+        <img src="avatar/m1.jpg" alt="profile photo">
+        <h3> Mina </h3>
+        <span class="title"> Mini Egypt Park</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+         
+        </div>
+        <p>
+          You feel strangely comfortable there. It is as if Bishop Mikhail is still alive and welcoming his guests
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m2.jpg" alt="profile photo">
+        <h3> Girgis </h3>
+        <span class="title"> Drunka Monastery </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        </div>
+        <p>
+          An important religious and tourist attraction. Very organized, very safe. Beautiful nature
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f5.jpg" alt="profile photo">
+        <h3> Sofia </h3>
+        <span class="title"> Moharraq Monastery </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          The most important and beautiful place in egypt, This is the frist place blessed by jesus hands
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f2.jpg" alt="profile photo">
+        <h3> Beshoy </h3>
+        <span class="title"> Moharraq Monastery</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          The most holy place in upper Egypt if not all Egypt. The holy family stayed in that place for more than six months.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f1.jpg" alt="profile photo">
+        <h3> Christina </h3>
+        <span class="title"> Monastery of Prince Tadros </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          A wonderful monastery on the banks of the Nile
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m4.jpg" alt="profile photo">
+        <h3> Michel </h3>
+        <span class="title"> Monastery of Prince Tadros  </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          One of the most beautiful and enchanting spots on earth
+        </p>
+      </div>
+
+    </div>
+  </div>
+  <!-- End Testimonials Section -->
+
+</body>
+
+<script src="javascript/main.js"> </script>
+
+<script>
+  //Start  IMAGE SLIDER 
+
+// Function to open modal for 4th place
+function openModal4() {
+  document.getElementById("myModal4").style.display = "block";
+}
+
+// Function to close modal for 4th place
+function closeModal4() {
+  document.getElementById("myModal4").style.display = "none";
+}
+
+// Function to control slides in modal for 4th place
+var slideIndex4 = 1;
+showSlides4(slideIndex4);
+
+function plusSlides4(n) {
+  showSlides4(slideIndex4 += n);
+}
+
+function currentSlide4(n) {
+  showSlides4(slideIndex4 = n);
+}
+
+function showSlides4(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides4");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+
+  if (n > slides.length) {
+      slideIndex4 = 1;
+  }
+  if (n < 1) {
+      slideIndex4 = slides.length;
+  }
+
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+
+  slides[slideIndex4 - 1].style.display = "block";
+  dots[slideIndex4 - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex4 - 1].alt;
+}
+
+// End  IMAGE SLIDER 
+</script>
+
+</html> 

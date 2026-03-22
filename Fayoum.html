@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en" id="blue">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fayoum</title>
+  <!-- reset file -->
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- Render All Elements Normally  -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css File -->
+  <!-- <link rel="stylesheet" href="css/sinai.css"> -->
+  <link rel="stylesheet" href="css/Cities.css">
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous"> -->
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px">
+    </a>
+
+    <nav class="gold">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" > Home </a></li>
+
+         <!-- Start Mega Menu -->
+         
+         <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <li><a class="active" href="#"> Fayoum </a></li>
+
+        <!-- Start Drop Menu -->
+
+            <li class="dropdown">
+              <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+              <div class="dropdown-content">
+                <a href="#fac">Fayoum Art Center</a>
+                <a href="#lq">Lake Qarun Reserve</a>
+                <a href="#mm">Madinet Madi</a>
+                <a href="#qq">Qasr Qaroun tem..</a>
+              </div>
+            </li i> 
+          <!-- End Drop Menu -->
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+<!-- Start Landing -->
+<div id="fayoumlanding" class="landing">
+  <div class="overlay">
+    <div class="text-landing">
+      <div class="content">
+        <h2>Fayoum </h2>
+        <p> Looking for a break from the crowds of the pyramids? Head to Fayoum! 
+          This haven for history buffs offers ideal weather (October to May, 24-25°C) 
+          for exploring ancient temples and Greco-Roman wonders. Uncover a hidden oasis 
+          overflowing with Egypt's past!</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Landing -->
+
+
+<!-- Start  Content-->
+<div class="Fayoum city">
+  <div class="container">
+    <br id="fac">
+    <h3  class="placee reveal"> Fayoum Art Center  </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Unleash your inner artist at the Fayoum Art Center! Founded by a 
+          renowned Egyptian artist, this center fosters creativity with residencies, 
+          studios, and an inspiring atmosphere. Explore the unique Caricature Museum, 
+          the first of its kind in the Middle East. Network with local and international 
+          artists, all amidst the beauty of Tunis Village!
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/fayom/مركز الفيوم للفنون.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/fayoum/مركز الفنون/f1.jpg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/مركز الفنون/f2.jpg" width="370px"  onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/مركز الفنون/f3.jpeg"  width="370px" onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/مركز الفنون/f4.jpeg"  width="370px" onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides1">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/fayoum/مركز الفنون/f1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/fayoum/مركز الفنون/f2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/fayoum/مركز الفنون/f3.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/fayoum/مركز الفنون/f4.jpeg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption">Fayoum Art Center  </p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/fayoum/مركز الفنون/f1.jpg" width="150px" onclick="currentSlide1(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/مركز الفنون/f2.jpg"  width="150px" onclick="currentSlide1(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/مركز الفنون/f3.jpeg"  width="150px" onclick="currentSlide1(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/مركز الفنون/f4.jpeg" width="150px" height="200px" onclick="currentSlide1(4)">
+        </div>
+      </div>
+    </div>
+    
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">77</div>
+    </div>
+
+    <!-- End Love -->
+
+
+    <br id="lq" >
+    <h3 class="placee reveal"> Lake Qarun Reserve</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Escape the crowds and discover Lake Qarun's magic! This oasis 
+          in Egypt's Fayoum boasts stunning blue waters teeming with birdlife 
+          (over 200 species!). Explore ancient history with Greco-Roman temples 
+          and fossil beds revealing 40-million-year-old secrets. Hike or boat and 
+          soak in the beauty – perfect spring or fall weather awaits!
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/fayom/بحيره قارون.mp4" type="video/mp4" style=" height: 20%;">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+      <!-- Images used to open the lightbox -->
+    <div class="row  gold-row" >
+      <div class="column">
+        <img src="photos/fayoum/بحيره قارون/ql1.jpeg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/بحيره قارون/ql2.jpg"  width="370px"  onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/بحيره قارون/ql3.jpeg"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/بحيره قارون/ql4.jpg"  width="370px"  onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides2">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/fayoum/بحيره قارون/ql1.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/fayoum/بحيره قارون/ql2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/fayoum/بحيره قارون/ql3.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/fayoum/بحيره قارون/ql4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption">Lake Qarun Reserve </p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/fayoum/بحيره قارون/ql1.jpeg" width="150px"  onclick="currentSlide2(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/بحيره قارون/ql2.jpg"  width="150px"  onclick="currentSlide2(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/بحيره قارون/ql3.jpeg"  width="150px" onclick="currentSlide2(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/بحيره قارون/ql4.jpg" width="150px"  onclick="currentSlide2(4)">
+        </div>
+      </div>
+    </div>
+    
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">90</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+    <br id="mm">
+    <h3 class="placee reveal">Madinet Madi</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Escape the pyramid crowds! Explore Madinet Madi, 
+          a hidden gem guarding Fayoum's entrance. Unearth its past, 
+          from Greek Narmouthis to "The City of the Past."  Wander ancient ruins 
+          at your own pace and discover a unique chapter in Egypt's history.
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/fayom/مدينه ماضي.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+    
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/fayoum/مدينه ماضي/m1.jpg"width="370px" onclick="openModal3();currentSlide3(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/مدينه ماضي/m2.jpeg"  width="370px"  onclick="openModal3();currentSlide3(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/مدينه ماضي/m3.jpeg"  width="370px" onclick="openModal3();currentSlide3(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/مدينه ماضي/m4.jpg"  width="370px" onclick="openModal3();currentSlide3(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/fayoum/مدينه ماضي/m1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/fayoum/مدينه ماضي/m2.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/fayoum/مدينه ماضي/m3.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/fayoum/مدينه ماضي/m4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> Madinet Madi</p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/fayoum/مدينه ماضي/m1.jpg" width="150px"  onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/مدينه ماضي/m2.jpeg"  width="150px"  onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/مدينه ماضي/m3.jpeg"  width="150px"  onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/مدينه ماضي/m4.jpg" width="150px"  onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+    
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">43</div>
+    </div>
+
+    <!-- End Love -->
+    <br id="qq">
+    <h3  class="placee reveal">QASR QAROUN TEMPLE</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Uncover the secrets of Qasr Qarun Temple, 
+          a 300 BC structure with hidden rooms, corridors, 
+          and a rooftop view of the desert. Witness the winter solstice 
+          spectacle when sunlight illuminates the inner sanctum. 
+          This adventure is perfect for history buffs and explorers alike.
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/fayom/قصر قارون.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+    
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/fayoum/قصر قارون/q1.jpg"width="370px" onclick="openModal4();currentSlide4(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/قصر قارون/q2.jpeg"  width="370px" onclick="openModal4();currentSlide4(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/قصر قارون/q3.jpg"  width="370px" onclick="openModal4();currentSlide4(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/fayoum/قصر قارون/q4.jpg"  width="370px" onclick="openModal4();currentSlide4(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal4" class="modal">
+      <span class="close cursor" onclick="closeModal4()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides4">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/fayoum/قصر قارون/q1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/fayoum/قصر قارون/q2.jpeg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/fayoum/قصر قارون/q3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/fayoum/قصر قارون/q4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides4(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides4(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption">QASR QAROUN TEMPLE </p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/fayoum/قصر قارون/q1.jpg" width="150px"  onclick="currentSlide4(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/قصر قارون/q2.jpeg"  width="150px"  onclick="currentSlide4(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/قصر قارون/q3.jpg" width="150px"  onclick="currentSlide4(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/fayoum/قصر قارون/q4.jpg" width="150px" onclick="currentSlide4(4)">
+        </div>
+      </div>
+    </div>
+
+      <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">43</div>
+    </div>
+
+    <!-- End Love -->
+  </div>
+</div>
+<!-- End  Content-->
+<hr class="last-goldhr">
+  <!-- Start Testimonials Section -->
+  <div class="testimonials" id="bluetestimonials">
+    <h2 class="main-title"> Visitors Comments </h2>
+    <div class="container reveal">
+      <div class="box">
+        <img src="avatar/f1.jpg" alt="profile photo">
+        <h3> Lily G </h3>
+        <span class="title"> Qaroun Reserve </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          Visiting Lake Qarun Reserve for the first time was an awe-inspiring experience. The sheer beauty of the landscape 
+          took my breath away, and the lake itself was truly magnificent and expansive. It's a natural wonder that must be seen 
+          to be believed, leaving a lasting impression on any traveler fortunate enough to witness its splendor.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f2.jpg" alt="profile photo">
+        <h3> 	Susan A </h3>
+        <span class="title"> Qarun Reserve </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+          
+        </div>
+        <p>
+          Stepping into Lake Qarun Reserve for the first time was like entering a dream. The beauty of the lake was simply mesmerizing, 
+          its vastness stretching out before me in awe-inspiring grandeur. And as the sun began to set, casting a golden glow over the 
+          water, the scene became even more magical. It's an experience that will forever be etched in my memory.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f3.jpg" alt="profile photo">
+        <h3> Sophie R </h3>
+        <span class="title"> Fayoum Art Center </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          
+        </div>
+        <p>
+          Discovering the Fayoum Art Center for the first time was a true delight. The beauty of the center's surroundings took my 
+          breath away, and once inside, I was captivated by the incredible artwork on display. It's a haven for art enthusiasts, 
+          offering a glimpse into the rich cultural heritage of the region. A must-visit destination for anyone seeking inspiration 
+          and artistic beauty.
+        </p>
+      </div>
+
+
+      <div class="box">
+        <img src="avatar/m4.jpg" alt="profile photo">
+        <h3> Omar K</h3>
+        <span class="title"> Fayoum Art Center </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        </div>
+        <p>
+          Exploring the Fayoum Art Center for the first time was a remarkable experience, even for a local like myself.
+            The beauty of the center's setting left me in awe, and the diverse array of artwork showcased inside was truly 
+            extraordinary. It's a hidden gem in Egypt that offers a unique and unforgettable artistic journey, one that I'm grateful 
+            to have discovered.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m3.jpg" alt="profile photo">
+        <h3> Ahmed S </h3>
+        <span class="title"> Madinet Madi </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        </div>
+        <p>
+          Visiting Madinet Madi for the first time was an enchanting experience. The beauty of the ancient city left me awestruck,
+            and the magnificent architecture of the buildings was truly impressive. It's a hidden gem that offers a glimpse into Egypt's
+            rich history and cultural heritage, a must-visit destination for any traveler seeking beauty and wonder
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f5.jpg" alt="profile photo">
+        <h3> Ava J </h3>
+        <span class="title">Qasr Qaroun </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          Exploring Qasr Qaroun Temple for the first time was an unforgettable experience. The beauty of the ancient structure 
+          left me in awe, and the sheer scale of the temple was truly impressive. Its grandeur and majesty are a testament to the 
+          rich history of Egypt, making it a must-see destination for any traveler seeking to immerse themselves in the wonders of 
+          antiquity.
+        </p>
+      </div>
+    </div>
+  </div>
+  <!-- End Testimonials Section -->
+
+</body>
+
+<script src="javascript/main.js"></script>
+
+<script>
+ // IMAGE SLIDER 
+ function openModal4() {
+  document.getElementById("myModal4").style.display = "block";
+}
+
+// Function to close modal for Mini Egypt Park
+function closeModal4() {
+  document.getElementById("myModal4").style.display = "none";
+}
+
+// Function to control slides in modal for Mini Egypt Park
+var slideIndex4 = 1;
+showSlides4(slideIndex4);
+
+function plusSlides4(n) {
+  showSlides4(slideIndex4 += n);
+}
+
+function currentSlide4(n) {
+  showSlides4(slideIndex4 = n);
+}
+
+function showSlides4(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides4");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+
+  if (n > slides.length) {
+      slideIndex4 = 1;
+  }
+  if (n < 1) {
+      slideIndex4 = slides.length;
+  }
+
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+
+  slides[slideIndex4 - 1].style.display = "block";
+  dots[slideIndex4 - 1].className += " active";
+  
+}
+</script>
+</html> 

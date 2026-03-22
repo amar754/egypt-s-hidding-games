@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en" id="gold">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Sohag </title>
+  <!-- reset file -->
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- Render All Elements Normally  -->
+  <link rel="stylesheet" href="css/normalize.css">
+   <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css File -->
+  <!-- <link rel="stylesheet" href="css/Sohag.css"> -->
+  <link rel="stylesheet" href="css/Cities.css">
+
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px">
+    </a>
+
+    <nav class="gold">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" > Home </a></li>
+
+         <!-- Start Mega Menu -->
+         
+         <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <li><a class="active" href="#"> Sohag </a></li>
+        <!-- Start Drop Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#temple-seti"> Temple of Seti </a>
+            <a href="#temple-osirion"> Temple of Osirion </a>
+            <a href="#red-monastery">  The Red Monastery </a>
+            <a href="#tutu-tomb"> Tu Tu Tomb </a>
+          </div>
+        </li>
+        <!-- End Drop Menu -->
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+<!-- Start Landing -->
+<div class="landing edit">
+  <video loop muted autoplay>
+    <source src="videos/Sohag/video.mp4" type="video/mp4">
+  </video>
+  <div class="overlay">
+    <div class="text-landing">
+      <div class="content">
+        <h2> Sohag </h2>
+        <p> Explore a recently unearthed, vibrantly-painted tomb and delve into ancient Egyptian beliefs. Witness the restored Red Monastery church, boasting breathtaking Byzantine art. Discover the historic city, with sites like the Dronka Monastery. </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End Landing -->
+
+
+<!-- Start  Content-->
+<div class="city">
+  <div class="container">
+    <br id="temple-seti">
+    <h3  class="dest-name reveal"> Temple of Seti </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> Unveiling Pharaoh Seti I's Temple: Journey to Abydos, a sacred necropolis. Explore the L-shaped wonder, built by Seti I and completed by his son Ramesses II. Witness the grand halls, hypostyle halls, and seven chapels dedicated to Egyptian gods. Descend into the Osiris complex, a hidden chamber for ancient rituals. Discover the Hall of Barques and the famed Abydos King List. A captivating testament to Egyptian faith and the afterlife!
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/Sohag/Seti1Temple/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Sohag/Seti1Temple/1.png" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/Seti1Temple/2.png"  width="370px"  onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/Seti1Temple/3.png"  width="370px"  onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/Seti1Temple/4.png"  width="370px"  onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides1">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Sohag/Seti1Temple/1.png" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Sohag/Seti1Temple/2.png" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Sohag/Seti1Temple/3.png" style="width:100%">
+        </div>
+
+        <div class="mySlides1">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Sohag/Seti1Temple/4.png" style="width:100%">
+        </div>
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Temple of Seti </p>
+        </div>
+        <!-- End Text Caption -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Sohag/Seti1Temple/1.png" width="150px" onclick="currentSlide1(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/Seti1Temple/2.png"  width="150px"  onclick="currentSlide1(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/Seti1Temple/3.png"  width="150px"  onclick="currentSlide1(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/Seti1Temple/4.png" width="150px" onclick="currentSlide1(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">104</div>
+    </div>
+
+    <!-- End Love -->
+
+
+    <br id="temple-osirion" >
+    <h3 class="dest-name reveal"> Temple of  Osirion </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> Unveiling a Pharaonic Enigma: The Osireion Temple! This captivating structure, shrouded in mystery, echoes the Valley of the Kings. Descend vibrant passageways adorned with Book of the Dead scenes. Discover a unique red granite chamber, surrounded by an enigmatic artificial lake.  Whispers of Pharaonic funerary practices and the cult of Osiris linger in the air.  Dare to unlock the mysteries - an unforgettable adventure awaits!
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/Sohag/OsireionTemple/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Sohag/OsireionTemple/1.png" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/OsireionTemple/2.png"  width="370px"  onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/OsireionTemple/3.png"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/OsireionTemple/4.png"  width="370px"  onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides2">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Sohag/OsireionTemple/1.png" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Sohag/OsireionTemple/2.png" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Sohag/OsireionTemple/3.png" style="width:100%">
+        </div>
+
+        <div class="mySlides2">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Sohag/OsireionTemple/4.png" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Osireion Temple </p>
+        </div>
+        <!-- End Text Caption -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Sohag/OsireionTemple/1.png" width="150px" onclick="currentSlide2(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/OsireionTemple/2.png"  width="150px" onclick="currentSlide2(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/OsireionTemple/3.png"  width="150px" onclick="currentSlide2(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/OsireionTemple/4.png" width="150px" onclick="currentSlide2(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">46</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+    <br id="red-monastery">
+    <h3  class="dest-name reveal"> The Red monastery </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> 
+          Explore the intricate details of the paintings, brought back to life by a dedicated team of international experts. See the ancient floor painstakingly reconstructed with limestone slabs and sand, revealing archaeological secrets beneath.
+          Marvel at the new altar, a simple yet elegant centerpiece, and the rescued architectural fragments displayed throughout the church. Learn the stories behind these relics, like the massive column topper once used as a grinding pestle!
+          Don't miss the unique lighting system that illuminates the artwork without harming the historic structure. Be amazed by the transformation of this once-gloomy church into a vibrant testament to Byzantine art and faith.
+        </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/Sohag/RedMonastery/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Sohag/RedMonastery/1.png" width="370px" onclick="openModal3();currentSlide3(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/RedMonastery/2.png"  width="370px" onclick="openModal3();currentSlide3(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/RedMonastery/3.png"  width="370px"  onclick="openModal3();currentSlide3(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/RedMonastery/4.png"  width="370px" onclick="openModal3();currentSlide3(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Sohag/RedMonastery/1.png" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Sohag/RedMonastery/2.png" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Sohag/RedMonastery/3.png" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Sohag/RedMonastery/4.png" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> The Red Monastery </p>
+        </div>
+        <!-- End Text Caption -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Sohag/RedMonastery/1.png" width="150px" onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/RedMonastery/2.png"  width="150px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/RedMonastery/3.png"  width="150px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/RedMonastery/4.png" width="150px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">53</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+
+    <br id="tutu-tomb">
+    <h3  class="dest-name reveal"> Tutu Tomb </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p> 
+          A remarkable discovery has come to light, offering a fascinating window into the rituals and beliefs of ancient Egypt. This is your chance to step back in time and be captivated by the wonders of the Pharaohs' era. Imagine yourself transported to a bygone era, surrounded by the majesty of their civilization. Don't miss this opportunity to delve into the past and be enthralled by the secrets this discovery unlocks.
+       </p>
+      </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/Sohag/TutuTomb/video.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Sohag/TutuTomb/1.png" width="370px" onclick="openModal4();currentSlide4(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/TutuTomb/2.png"  width="370px" onclick="openModal4();currentSlide4(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/TutuTomb/3.png"  width="370px"  onclick="openModal4();currentSlide4(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Sohag/TutuTomb/4.png"  width="370px" onclick="openModal4();currentSlide4(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal4" class="modal">
+      <span class="close cursor" onclick="closeModal4()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides4">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Sohag/TutuTomb/1.png" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Sohag/TutuTomb/2.png" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Sohag/TutuTomb/3.png" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Sohag/TutuTomb/4.png" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides4(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides4(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Tutu Tomb </p>
+        </div>
+        <!-- End Text Caption -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Sohag/TutuTomb/1.png" width="150px" onclick="currentSlide4(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/TutuTomb/2.png"  width="150px" onclick="currentSlide4(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/TutuTomb/3.png"  width="150px" onclick="currentSlide4(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Sohag/TutuTomb/4.png" width="150px" onclick="currentSlide4(4)">
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">35</div>
+    </div>
+
+    <!-- End Love -->
+  </div>
+</div>
+<!-- End  Content-->
+<hr class="last-goldhr">
+  <!-- Start Testimonials Section -->
+  <div class="testimonials" id="goldtestimonials">
+    <h2 class="main-title"> Visitors Comments </h2>
+    <div class="container reveal">
+      <div class="box">
+        <img src="avatar/f3.jpg" alt="profile photo">
+        <h3> Mari </h3>
+        <span class="title"> Temple of Seti </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          Temple commemorative to the Pharaoh Seti l. And consecrate to Amon-Ra. It's little visited by tourist. It's amazing!! place for spiritual seekers since is quite and has many spaces for meditation.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m3.jpg" alt="profile photo">
+        <h3> Amr </h3>
+        <span class="title"> Temple of Seti  </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+          
+        </div>
+        <p>
+          Loved everything I saw. Venders are very rude. Their speaking sounds like they are yelling at you.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f4.jpg" alt="profile photo">
+        <h3> Malika </h3>
+        <span class="title"> Sand City </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          
+        </div>
+        <p>
+          If you finished all the sightseeing in luxor and still have time you may visit it's good.
+        </p>
+      </div>
+
+
+      <div class="box">
+        <img src="avatar/m1.jpg" alt="profile photo">
+        <h3> Aadrian </h3>
+        <span class="title"> Temple of Osirion </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+         
+        </div>
+        <p>
+          One of the most revered sites in Egypt, highly recommend the visit here in Abydos.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m2.jpg" alt="profile photo">
+        <h3> Tom </h3>
+        <span class="title"> Osirion Temple </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        </div>
+        <p>
+          The only temple in all of Egypt where you can see the flower of life (an ancient symbol that you will find in other countries)
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f5.jpg" alt="profile photo">
+        <h3> Sofia </h3>
+        <span class="title"> The Red Monastery </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          Blessed, quite place, historical, Vivid colors on the walls since the fourth century, highly recommend to visit it.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f2.jpg" alt="profile photo">
+        <h3> Dina </h3>
+        <span class="title"> The Red Monastery  </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-solid fa-star filled filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          The old monastery is a magical place. The people present were all charming.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/f1.jpg" alt="profile photo">
+        <h3> Sara </h3>
+        <span class="title"> Tutu Tomb </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          A magnificent tomb that not many people know about, truly worth discovering.
+        </p>
+      </div>
+
+      <div class="box">
+        <img src="avatar/m4.jpg" alt="profile photo">
+        <h3> John </h3>
+        <span class="title"> Temple of Seti  </span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          Come and visit,take your time,this was the temple of Seti in the Ten commandments! When I stand in this temple(his temple on the side not the mortuary one) I imagine Moses being brought in in chains,you can really stand here,how amazing is that:-)
+        </p>
+      </div>
+
+    </div>
+  </div>
+  <!-- End Testimonials Section -->
+
+</body>
+
+<script src="javascript/main.js"> </script>
+
+<script>
+  //Start  IMAGE SLIDER 
+
+// Function to open modal for 4th place
+function openModal4() {
+  document.getElementById("myModal4").style.display = "block";
+}
+
+// Function to close modal for 4th place
+function closeModal4() {
+  document.getElementById("myModal4").style.display = "none";
+}
+
+// Function to control slides in modal for 4th place
+var slideIndex4 = 1;
+showSlides4(slideIndex4);
+
+function plusSlides4(n) {
+  showSlides4(slideIndex4 += n);
+}
+
+function currentSlide4(n) {
+  showSlides4(slideIndex4 = n);
+}
+
+function showSlides4(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides4");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+
+  if (n > slides.length) {
+      slideIndex4 = 1;
+  }
+  if (n < 1) {
+      slideIndex4 = slides.length;
+  }
+
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+
+  slides[slideIndex4 - 1].style.display = "block";
+  dots[slideIndex4 - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex4 - 1].alt;
+}
+
+// End  IMAGE SLIDER 
+</script>
+
+</html> 

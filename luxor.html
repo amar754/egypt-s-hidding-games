@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" id=gold>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxor</title>
+        <!-- reset file -->
+        <link rel="stylesheet" href="css/reset.css">
+        <!-- Render All Elements Normally  -->
+          <link rel="stylesheet" href="css/normalize.css">
+        <!-- Font Awesome Icons -->
+          <!-- <link rel="stylesheet" href="css/all.min.css"> -->
+        <!-- css File -->
+        <!-- <link rel="stylesheet" href="css/Governorates.css"> -->
+       <link rel="stylesheet" href="css/Cities.css">
+
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous">
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px" >
+    </a>
+
+    <nav class="gold">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" >Home</a></li> 
+
+         <!-- Start Mega Menu -->
+         
+         <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="new valley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <li><a class="active" href="#">Luxor</a></li> 
+        <!-- Start Drop Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places<i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#Habu">Habu city</a> 
+            <a href="#khonsu">Temple of Khonsu</a>
+            <a href="#isna">Isna city</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+
+<!--start landing-->
+<div id="luxor-landing" class="landing"  >
+    <div class="overlay">
+    <div class="text-landing">
+        <div class="content">
+            <h2>Welcome to Luxor </h2>
+            <p> Is renowned for its historical and archaeological significance, often likened to an open-air museum.
+              Surrounded by the Nile and the desert, the governorate boasts natural beauty that enhances its appeal. 
+              Luxor is an ideal destination for history enthusiasts and lovers of ancient Egypt, offering a unique and unforgettable tourist experience.
+            </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--End landing-->
+
+  <!--Start content-->
+<div class="Luxor city" >
+  <div class="container">
+    <br id="Habu">
+    <h3 class="placee reveal">Habu city </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Prepare to immerse yourself in the world of myths and history in the city of "Habu," where the beauty of ancient Pharaonic architecture meets the charm of civilization. The Temple of "Habu" is one of the greatest temples on the West Bank of Luxor, built by King Ramesses III to immortalize his feats and greatness. With 3200 years having passed, its walls still narrate ancient stories with their vibrant colors and preserve the secrets of ancient Egyptian civilization. Dive into the details of ancient times and enjoy the eternal charm of Luxor in "Habu." 🏛</p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/luxor/video-habu.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/luxor/habu/هابو1.jpg" width="370px"  onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/luxor/habu/هابو2.jpg"  width="370px"  onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/luxor/habu/هابو3.jpg"  width="370px" onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/luxor/habu/هابو4.jpg"  width="370px" onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+      <div class="mySlides1">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/luxor/habu/هابو1.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/luxor/habu/هابو2.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/luxor/habu/هابو3.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/luxor/habu/هابو4.jpg" style="width:100%">
+      </div>
+
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption">Habu city </p>
+      </div>
+      <div class="caption-container">
+        <p id="caption">Habu city </p>
+      </div>
+
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/luxor/habu/هابو1.jpg" width="150px"  onclick="currentSlide1(1)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/luxor/habu/هابو2.jpg"  width="150px"  onclick="currentSlide1(2)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/luxor/habu/هابو3.jpg"  width="150px" onclick="currentSlide1(3)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/luxor/habu/هابو4.jpg" width="150px" onclick="currentSlide1(4)">
+      </div>
+    </div>
+    </div>
+
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">77</div>
+    </div>
+
+    <!-- End Love -->
+  
+
+
+    <br id="khonsu">
+    <h3 class="placee reveal">Temple of Khonsu </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Get ready for a magical journey into the heart of Ancient Egypt! Discover the Temple of the god "Khonsu," a witness to Egypt's glorious history. Built skillfully since ancient times, it captivates you with its beauty and magnificence. Its name means "The Traveler," symbolizing the greatness and beauty of the moon in the sky and on the earth. The Temple of Khonsu is considered a sacred place preserving Egypt's unique history and grand heritage. Join us on an unparalleled exploratory journey and enjoy the beauty of Ancient Egyptian civilization.</p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video">
+          <source src="videos/luxor/khonsu.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/luxor/khonsu/خنسو1.jpg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/luxor/khonsu/خنسو2.jpg"  width="370px"  onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/luxor/khonsu/خنسو3.jpg"  width="370px"  onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/luxor/khonsu/خنسو4.jpg"  width="370px" onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+  
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+  
+      <div class="mySlides2">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/luxor/khonsu/خنسو1.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/luxor/khonsu/خنسو2.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/luxor/khonsu/خنسو3.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/luxor/khonsu/خنسو4.jpg" style="width:100%">
+      </div>
+  
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+  
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption">Temple of Khonsu </p>
+      </div>
+  
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/luxor/khonsu/خنسو1.jpg" width="150px"  onclick="currentSlide2(1)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/luxor/khonsu/خنسو2.jpg"  width="150px" onclick="currentSlide2(2)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/luxor/khonsu/خنسو3.jpg"  width="150px"  onclick="currentSlide2(3)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/luxor/khonsu/خنسو4.jpg" width="150px"  onclick="currentSlide2(4)">
+      </div>
+    </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">90</div>
+    </div>
+
+    <!-- End Love -->
+
+  
+
+
+
+    <br id="isna">
+    <h3 class="placee reveal">Isna city </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Get ready to discover a hidden historical gem in the south of Luxor, Esna. Esna is distinguished by its ancient history and unique rich culture that extends for thousands of years. Visitors can enjoy the first mosque built in the city, Al-Omari Mosque, as well as visit the oldest monasteries, such as the Monastery of St. Matheos the Anchorite and the Monastery of the Martyrs. Additionally, there is the archaeological agency of Al-Gadawy, which combines the Esna Roman Temple and an ancient mosque minaret.</p>
+      </div>
+      <div class="video-container"> 
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/luxor/isna.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/luxor/isna/اسنا1.jpg" width="370px"  onclick="openModal3();currentSlide3(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/luxor/isna/اسنا2.jpg"  width="370px"  onclick="openModal3();currentSlide3(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/luxor/isna/اسنا3.jpg"  width="370px" onclick="openModal3();currentSlide3(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/luxor/isna/اسنا4.jpg"  width="370px" onclick="openModal3();currentSlide3(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/luxor/isna/اسنا1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/luxor/isna/اسنا2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/luxor/isna/اسنا3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/luxor/isna/اسنا4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> Isna city </p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/luxor/isna/اسنا1.jpg" width="150px"  onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/luxor/isna/اسنا2.jpg"  width="150px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/luxor/isna/اسنا3.jpg"  width="150px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/luxor/isna/اسنا4.jpg" width="150px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">43</div>
+    </div>
+    <!-- End Love -->
+  </div>
+</div>
+<!-- End  Content-->
+
+<hr class="last-goldhr">
+<!-- Start Testimonials Section -->
+<div class="testimonials" id="goldtestimonials">
+  <h2 class="main-title reveal"> Visitors Comments </h2>
+  <div class="container reveal">
+    <div class="box">
+      <img src="avatar/f3.jpg" alt="profile photo">
+      <h3> Helenjen </h3>
+      <span class="title"> Habu temple </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        Another lesser known gem in Luxor!It pays to do research before travelling to Luxor, even though we had been here back in 2006, we had no idea of the existence of wonderful habu temple. Our favourite, after Hathor's Temple Dendera north of Luxor. Not as busy as the Luxor or Karnak Temples but also in much better condition than both of these. Definitely worth a visit whilst on the West Bank. Its entry ticket is included with the Premium Luxor Pass as all of Luxor's attractions are.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/m3.jpg" alt="profile photo">
+      <h3> Rachel </h3>
+      <span class="title"> Habu temple</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        
+      </div>
+      <p>
+        Worth the trip!<br>
+        Go visit Habu temple! It's worth it! We had seen a number of stunning sites on our trip, 
+        but this one blew me away. The colors are so vibrant against a backdrop of damage from time and other religious groups. 
+        It wasn't very busy but it's definitely worth a stop and it ended up being my favorite.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/f4.jpg" alt="profile photo">
+      <h3> Emma </h3>
+      <span class="title"> Khonsu temple </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        
+      </div>
+      <p>
+        When I entered the Temple of Khonsu in Luxor, I truly felt like I was transported back in time to the era of the pharaohs. 
+        From the magnificent architecture of the temple, which reflects the mastery of ancient Egyptian engineering,
+        to the astonishing stone carvings on the walls, every detail of the temple was awe-inspiring and impressive.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/m2.jpg" alt="profile photo">
+      <h3> Ziad </h3>
+      <span class="title">Isna city temple</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+      </div>
+      <p>
+        Compared to other temples in Egypt, Isna city temple is on the smaller side.
+        That said, the paintings and the interesting columns are just an amazing site. Stopping here is very worthwhile. 
+        The colors in the paintings are expecially well-preserved. Don't miss this small temple. A stop here is worth it.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/f5.jpg" alt="profile photo">
+      <h3> Ethar </h3>
+      <span class="title">Temple of Khnum</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        <i class="fa-regular fa-star empty"></i>
+      </div>
+      <p>
+        Temple of Khnum in Esna, south of Luxor is a beautiful temple. the colors and carvings on the columns are amazing.
+        the temple is in the heart of the city market, which is nice to dive into the culture of local people.
+      </p>
+    </div>
+
+
+    <div class="box">
+      <img src="avatar/f1.jpg" alt="profile photo">
+      <h3> Mira </h3>
+      <span class="title">Isna city temple</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        I was not aware of the existence of Esna city before. 
+        It truly is an amazing city. I enjoyed getting to know the customs and rich heritage of its people.<br>
+        It's indeed a wonderful city worth visiting.
+      </p>
+    </div>
+
+  </div>
+</div>
+<!-- End Testimonials Section -->
+
+  </body>
+  <script src="javascript/main.js">  </script>  
+  </html>

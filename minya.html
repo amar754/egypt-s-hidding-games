@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en" id="gold">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> El-Minya </title>
+        <!-- reset file -->
+        <link rel="stylesheet" href="css/reset.css">
+        <!-- Render All Elements Normally  -->
+          <link rel="stylesheet" href="css/normalize.css">
+        <!-- Font Awesome Icons -->
+          <link rel="stylesheet" href="css/all.min.css">
+        <!-- css File -->
+        <link rel="stylesheet" href="css/Cities.css">
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous">
+</head>
+<body>
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px" >
+    </a>
+
+    <nav class="gold">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" >Home</a></li> 
+
+         <!-- Start Mega Menu -->
+         
+         <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <li><a class="active" href="#">El-Minya</a></li> 
+        <!-- Start Drop Menu -->
+        
+        <li class="dropdown">
+          <a href="#" class="dropbtn"> Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#am">Akhenaton Museum </a>
+            <a href="#vm">Virgin Mary Church</a>
+            <a href="#bh">Beni Hasan Tombs</a>
+            <a href="#tg">Tunah El Gebel</a>
+           </div>
+        </li>
+        <!-- End Drop Menu -->
+      </ul>
+      
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+
+
+  </div>
+</header>
+<!-- End Header -->
+<!-- <div class="cont">
+  <label class="switch">
+    <input type="checkbox" onclick="toggleDarkMode()">
+    <span class="slider round"></span>
+  </label>
+</div> -->
+<!--start landing-->
+<div id="minya-landing" class="landing"  >
+    <div class="overlay">
+      <div class="text-landing">
+        <div class="content">
+            <h2> WELCOME TO El-Minya </h2>
+            <p> Al Minya's magic unfolds in comfort! October to April offers perfect weather,
+              ideal for exploring ancient sites and outdoor adventures. Escape the summer heat and discover 
+             a hidden gem under sunny skies!
+         </p>
+        </div>
+      </div> 
+    </div>
+  </div>
+  <!--End landing-->
+
+  <!--Start content-->
+<div class="minya city" >
+  <div class="container">
+    <br id="am">
+    <h3 class="placee reveal"> Akhenaton Museum</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Explore the Aten Museum in Minya, Egypt! See Pharaoh Akhenaten's era, shop at bazaars,
+          and enjoy the Nile views all at this iconic museum.The Akhenaten Museum in Minya, a striking piece of
+          contemporary architecture based on the form of a pyramid. The museum was constructed recently and intended to house artefacts from nearby Amarna.
+          The Akhenaten Museum covers everything related to the history of Tell Amarna, of Akhenaton and the philosophy of monotheism in ancient Egypt.
+          The most dazzling feature in the museum is its 650-meter walkway along the Nile.
+       </p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/minya/متحف أخناتون.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/المنيا/متحف أخناتون/متحف اخناتون 1.jpg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/متحف أخناتون/متحف اخناتون 2.png"  width="370px" onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/متحف أخناتون/متحف اخناتون.jpg"  width="370px" onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/متحف أخناتون/متحف اخناتون3.jpg"  width="370px" onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+      <div class="mySlides1">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/المنيا/متحف أخناتون/متحف اخناتون 1.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/المنيا/متحف أخناتون/متحف اخناتون 2.png" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/المنيا/متحف أخناتون/متحف اخناتون.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/المنيا/متحف أخناتون/متحف اخناتون3.jpg" style="width:100%">
+      </div>
+
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption">Akhenaton Museum </p>
+      </div>
+
+      <div class="caption-container">
+        <p id="caption">Akhenaton Museum</p>
+      </div>
+
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/المنيا/متحف أخناتون/متحف اخناتون 1.jpg" width="150px" onclick="currentSlide1(1)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/المنيا/متحف أخناتون/متحف اخناتون 2.png"  width="150px"  onclick="currentSlide1(2)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/المنيا/متحف أخناتون/متحف اخناتون.jpg"  width="150px" onclick="currentSlide1(3)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/المنيا/متحف أخناتون/متحف اخناتون3.jpg" width="150px"  onclick="currentSlide1(4)">
+      </div>
+    </div>
+    </div>
+
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">87</div>
+    </div>
+
+    <!-- End Love -->
+  
+
+
+    <br id="vm">
+    <h3 class="placee reveal"> Virgin Mary Church </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Holy Family resting spot! Explore a historic church built on a Roman temple foundation, offering a unique layout.
+          There is no doubt that Virgin Mary Church in Deir Gabal Al-Tayr, is a sacred place that is considered among the important stations in 
+          the journey of the Holy Family to the land of Egypt.
+          The monastery is located on the top of the mountain on the eastern bank of the Nile River in the city of Samalout – Minya Governorate.
+          The church was originally a Roman temple with an entrance from the eastern side, according 
+          to the architectural historian Robert Curzon 
+          </p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video">
+          <source src="videos/minya/كنيسة عزرا ماري.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/المنيا/كنيسة عزرا ماري/JabalElTair.jpg" width="370px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/كنيسة عزرا ماري/عزرا مارى 1.jpg"  width="370px" onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/كنيسة عزرا ماري/عزرا مارى 2.jpg"  width="370px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/كنيسة عزرا ماري/عزرا مارى.jpg"  width="370px" onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+  
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+  
+      <div class="mySlides2">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/المنيا/كنيسة عزرا ماري/JabalElTair.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/المنيا/كنيسة عزرا ماري/عزرا مارى 1.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/المنيا/كنيسة عزرا ماري/عزرا مارى 2.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/المنيا/كنيسة عزرا ماري/عزرا مارى.jpg" style="width:100%">
+      </div>
+  
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+  
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption">  Virgin Mary Church </p>
+      </div>
+  
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/المنيا/كنيسة عزرا ماري/JabalElTair.jpg" width="150px" onclick="currentSlide2(1)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/المنيا/كنيسة عزرا ماري/عزرا مارى 1.jpg"  width="150px" onclick="currentSlide2(2)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/المنيا/كنيسة عزرا ماري/عزرا مارى 2.jpg"  width="150px" onclick="currentSlide2(3)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/المنيا/كنيسة عزرا ماري/عزرا مارى.jpg" width="150px" onclick="currentSlide2(4)">
+      </div>
+    </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">91</div>
+    </div>
+
+    <!-- End Love -->
+
+  
+
+
+
+    <br id="bh">
+    <h3 class="placee reveal"> Beni Hasan Tombs </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Dive into Ancient Egypt! Beni Hasan Tombs boasts colorful pictures of daily life - farming, hunting, 
+          and even war! Imagine life thousands of years ago.
+          The decorated tombs of Beni Hassan, a cemetery site on the east bank of the Nile in central Egypt,
+          not only bear the stamp of the artisans who decorated them, but also reflect the lives lived by the deceased. 
+          The tombs date to the 11th and 12th Dynasties of Egypt's Middle Kingdom (2050-1650 B.C.) and offer some of 
+          the best-preserved examples of how artists and tomb owners conceived of the natural world
+        </p>
+      </div>
+      <div class="video-container"> 
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/minya/مقابر بني حسن.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/المنيا/مقابر بني حسن/2023-11-14.jpg" width="320px" onclick="openModal3();currentSlide3(1)">
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/مقابر بني حسن/مقابر بنى حسن 1.jpg"  width="320px" onclick="openModal3();currentSlide3(2)" >
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/مقابر بني حسن/مقابر بنى حسن 2.jpg"   width="320px"  onclick="openModal3();currentSlide3(3)">
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/مقابر بني حسن/مقابر بنى حسن.jpg"   width="320px" onclick="openModal3();currentSlide3(4)">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/المنيا/مقابر بني حسن/2023-11-14.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/المنيا/مقابر بني حسن/مقابر بنى حسن 1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/المنيا/مقابر بني حسن/مقابر بنى حسن 2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/المنيا/مقابر بني حسن/مقابر بنى حسن.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption">Beni Hasan Tombs </p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/القاهرة/قصر البارون/حديقة القصر.jpeg" width="170px" onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/القاهرة/قصر البارون/قصر البارون 2.jpeg" width="170px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/القاهرة/قصر البارون/قصر البارون 3.jpeg" width="170px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/القاهرة/قصر البارون/قصر البارون.jpeg" width="170px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">34</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="tg">
+    <h3  class="dest-name reveal"> Tunah El Gebel</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p  class="reveal">Explore a unique Egyptian necropolis at Tuna el-Gebel! See fascinating temples
+          blending Egyptian and Greek styles. Discover mummies, both human and animal, in a site unlike any other in Egypt.
+          Temples, houses and tombs, animal worship and human necropolis – Tuna el-Gebel is a fascinating site about 270 km south of Cairo,
+           as long as the crow flies. Since more than 100 years archaeologists attempt to discover the secrets in the sand of the desert.
+            Most of the buildings belong to the Ptolemaic and Roman period between 300 BC and 300 AD.
+       </p>
+       </div>
+      <div class="video-container reveal">
+        <video controls autoplay muted loop class="bg-video">
+          <source src="videos/minya/زياره الى منطقة اثار تونه الجبل بملوى - المنيا.mp4" type="video/mp4">
+          Unfortunately Your Browser Doesn't Support This Video Media
+        </video>
+      </div>
+    </div>
+
+     <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/المنيا/تونا الجبل/تونا الجبل 2.jpg" width="320px"  onclick="openModal4();currentSlide4(1)" >
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/تونا الجبل/تونا الجبل 4.jpg"  width="320px"  onclick="openModal4();currentSlide4(2)" >
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/تونا الجبل/تونا الجبل.jpg"   width="320px" onclick="openModal4();currentSlide4(3)" >
+      </div>
+      <div class="column">
+        <img src="photos/المنيا/تونا الجبل/تونا الجبل3.jpg"   width="320px" onclick="openModal4();currentSlide4(4)" >
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal4" class="modal">
+      <span class="close cursor" onclick="closeModal4()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides4">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/المنيا/تونا الجبل/تونا الجبل 2.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/المنيا/تونا الجبل/تونا الجبل 4.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/المنيا/تونا الجبل/تونا الجبل.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides4">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/المنيا/تونا الجبل/تونا الجبل3.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides4(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides4(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <div class="caption-container">
+          <p id="caption"> Tunah El Gebel </p>
+        </div>
+        <!-- End Caption Text -->
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/المنيا/تونا الجبل/تونا الجبل 2.jpg" width="170px"  onclick="currentSlide4(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/المنيا/تونا الجبل/تونا الجبل 4.jpg" width="170px"  onclick="currentSlide4(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/المنيا/تونا الجبل/تونا الجبل.jpg" width="170px"  onclick="currentSlide4(3)">
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/المنيا/تونا الجبل/تونا الجبل3.jpg" width="170px"  onclick="currentSlide4(4)" >
+        </div>
+      </div>
+    </div>
+
+     <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">58</div>
+    </div>
+
+    <!-- End Love -->
+
+
+
+
+
+    
+  </div>
+</div>
+<!-- End  Content-->
+<hr class="last-goldhr">
+<!-- Start Testimonials Section -->
+<div class="testimonials" id="goldtestimonials">
+  <h2 class="main-title reveal"> Visitors Comments </h2>
+  <div class="container reveal">
+    <div class="box">
+      <img src="avatar/f1.jpg" alt="profile photo">
+      <h3> Stella </h3>
+      <span class="title"> Abu Dabbab Beach</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+        </div>
+        <p>
+          Oh man, look at what the temples look like inside and out. I never stop being amazed every time I see Egyptian temples
+        </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\m3.jpg" alt="profile photo">
+      <h3> Davis </h3>
+      <span class="title"> Ras Hankorab Beach</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+      </div>
+      <p>
+        When you mention Egypt, you will find all the tourist attractions and all types of tourism.
+         I think it is the only country that brings everything different together
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\f5.jpg" alt="profile photo">
+      <h3> Lucy </h3>
+      <span class="title"> Wadi El-Qulaan</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          As a Christian, I felt eager to visit Egypt after seeing the Church of the Virgin Mary. I can only say that it is beautiful.
+        </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\m4.jpg" alt="profile photo">
+      <h3> Lopez </h3>
+      <span class="title"> Ras Hankorab Beach</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        </div>
+        <p>
+          More Pharaonic temples This is awesome man, I'm looking forward to visiting it soon.
+        </p>
+    </div>
+
+
+    <div class="box">
+      <img src="avatar\m2.jpg" alt="profile photo">
+      <h3> Miller </h3>
+      <span class="title"> Ras Hankorab Beach</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        </div>
+        <p>
+          The inscriptions and drawings on the walls of the temples take you to the era of the Pharaohs,
+           where it is impossible to exist, but you wish.
+        </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar\f2.jpg" alt="profile photo">
+      <h3> Camilla </h3>
+      <span class="title"> Wadi El-Qulaan</span>
+        <div class="rate">
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-solid fa-star filled"></i>
+          <i class="fa-regular fa-star-half-stroke half-filled"></i>
+          <i class="fa-regular fa-star empty"></i>
+        </div>
+        <p>
+          Oh man, the more I delve into this site, the more I will be amazed and discover more.
+           The more I think I have reached the limit, discover more yet
+        </p>
+    </div>
+    
+
+  </div>
+</div>
+<!-- End Testimonials Section -->
+
+  </body>
+
+  <script src="javascript/main.js"> </script>
+
+
+ <script>
+  // Function to open modal for 4th place
+function openModal4() {
+  document.getElementById("myModal4").style.display = "block";
+}
+
+// Function to close modal for 4th place
+function closeModal4() {
+  document.getElementById("myModal4").style.display = "none";
+}
+
+// Function to control slides in modal for 4th place
+var slideIndex4 = 1;
+showSlides4(slideIndex4);
+
+function plusSlides4(n) {
+  showSlides4(slideIndex4 += n);
+}
+
+function currentSlide4(n) {
+  showSlides4(slideIndex4 = n);
+}
+
+function showSlides4(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides4");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+
+  if (n > slides.length) {
+      slideIndex4 = 1;
+  }
+  if (n < 1) {
+      slideIndex4 = slides.length;
+  }
+
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+
+  slides[slideIndex4 - 1].style.display = "block";
+  dots[slideIndex4 - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex4 - 1].alt;
+}
+ //End Image SLIDER 
+  </script>
+
+
+   
+</html>

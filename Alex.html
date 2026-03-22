@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en" id="blue">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex</title>
+  <!-- reset file -->
+  <link rel="stylesheet" href="css/reset.css">
+  <!-- Render All Elements Normally  -->
+  <link rel="stylesheet" href="css/normalize.css">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css File -->
+  <!-- <link rel="stylesheet" href="css/sinai.css"> -->
+  <link rel="stylesheet" href="css/Cities.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous">
+</head>
+<body> 
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" >
+    </a>
+    <nav class="gold">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" >Home</a></li>
+        <!-- Start Mega Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn"> Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Qena.html">Qena </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <li><a class="active" href="#"> Alexandria  </a></li>
+        <!-- Start Drop Menu -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#KomEl-Shoqafa"> Kom El-Shoqafa </a>
+            <a href="#Marmina"> Mar Mina Monastery </a>
+            <a href="#RaasElTin">  Raas ElTin Palace </a>
+          </div>
+        </li>
+        <!-- End Drop Menu -->
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+<!--start landing-->
+<div id="Alex-landing" class="landing"  >
+    <div class="overlay">
+    <div class="text-landing">
+        <div class="content">
+            <h2> Alexandria</h2>
+            <p> Alexandria welcomes you with its refreshing atmosphere
+              and rich history, where culture and coastal 
+              charm come together in this marvelous city in Egypt. 
+              Whether you're seeking historical landmarks or relaxation 
+              on the shores of the Mediterranean Sea, Alexandria is the 
+              perfect destination. Let us take you on a quick tour to discover 
+              the enchanting magic of this city.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--End landing-->
+
+  <!--Start content-->
+<div class="city" >
+  <div class="container">
+    <br id="KomEl-Shoqafa">
+    <h3 class="dest-name reveal">Catacombs of Kom El-Shoqafa</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p >Explore the Catacombs of Kom El Shoqafa, 
+          an ancient necropolis in Alexandria dating back 
+          to the second century AD. This historical site blends Roman, 
+          Hellenistic, and Pharaonic art styles, seen in its wall paintings, 
+          statues, and tombs. Descend into the underground chambers carved into 
+          bedrock, featuring a central antechamber adorned with Egyptian and 
+          Roman-themed decorations. Discover the tombs of Emperor Tigrane and 
+          Wardian, and experience the fascinating fusion of ancient cultures at 
+          this unique archaeological site.
+        </p>
+        </div>
+      <div class="video-container reveal">
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/Alex/KOM EL-SHOQAFA.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Alex/Kom El-Shoqafa/1.jpeg" width="370px" onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Alex/Kom El-Shoqafa/2.jpg"  width="370px" onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Alex/Kom El-Shoqafa/3.jpg"  width="370px"  onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Alex/Kom El-Shoqafa/4.jpg"  width="370px"  onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+      <div class="mySlides1">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/Alex/Kom El-Shoqafa/1.jpeg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/Alex/Kom El-Shoqafa/2.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/Alex/Kom El-Shoqafa/3.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/Alex/Kom El-Shoqafa/4.jpg" style="width:100%">
+      </div>
+
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption"> </p>
+      </div>
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption">  Catacombs of Kom El-Shoqafa</p>
+      </div>
+
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/Alex/Kom El-Shoqafa/1.jpeg" width="150px"  onclick="currentSlide1(1)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/Alex/Kom El-Shoqafa/2.jpg"  width="150px" onclick="currentSlide1(2)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/Alex/Kom El-Shoqafa/3.jpg"  width="150px"  onclick="currentSlide1(3)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/Alex/Kom El-Shoqafa/4.jpg" width="150px" onclick="currentSlide1(4)">
+      </div>
+    </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">77</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="Marmina">
+    <h3 class="dest-name reveal">Mar Mina Monastery </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p id="alex-p">Get ready to explore the Monastery of Saint Mina near Alexandria, 
+          Egypt, where this site serves as a tranquil haven reflecting the 
+          Coptic heritage and religious history of the region. The enchanting 
+          monastery offers a serene atmosphere filled with beauty, featuring 
+          traditional Coptic architecture that exudes charm and historical 
+          significance. Visitors can participate in Coptic prayers and religious
+          rituals while enjoying the spiritual ambiance. 
+          Discover the history of Christianity in Egypt and the allure of 
+          ancient monasteries  on the shores of the 
+          Mediterranean Sea.</p>
+        </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video">
+          <source src="videos/Alex/Mar-Mina.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Alex/Marmina Monastery/1.jpg" width="370px"  onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Alex/Marmina Monastery/2.jpg"  width="370px" onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Alex/Marmina Monastery/3.jpg"  width="370px"  onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos//Alex/Marmina Monastery/4.webp"  width="370px" onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+  
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+  
+      <div class="mySlides2">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/Alex/Marmina Monastery/1.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/Alex/Marmina Monastery/2.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/Alex/Marmina Monastery/3.jpg" style="width:100%">
+      </div>
+      <div class="mySlides2">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos//Alex/Marmina Monastery/4.webp" style="width:100%">
+      </div>
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption"> </p>
+      </div>
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption">  Mar Mina Monastery</p>
+      </div>
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/Alex/Marmina Monastery/1.jpg" width="150px" onclick="currentSlide2(1)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/Alex/Marmina Monastery/2.jpg"  width="150px"  onclick="currentSlide2(2)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/Alex/Marmina Monastery/3.jpg"  width="150px"  onclick="currentSlide2(3)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/Alex/Marmina Monastery/4.webp" width="150px" onclick="currentSlide2(4)">
+      </div>
+    </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">90</div>
+    </div>
+    <!-- End Love -->
+
+    <br id="RaasElTin">
+    <h3 class="dest-name reveal">Raas ElTin Palace</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p class="alex-p">Explore Ras El Tin Palace in Alexandria, where beauty meets 
+          history to create an ideal tourist destination. Discover 
+          luxurious corridors, stunning rooms, and breathtaking views of the 
+          Mediterranean Sea from the palace gardens. Dating back to Muhammad 
+          Ali Pasha's era, this palace showcases unique architectural styles 
+          blending Islamic and Roman influences. Don't miss visiting the 
+          beautiful mosque inside the palace and uncovering its rich historical 
+          and cultural significance. Experience an unforgettable journey in 
+          Alexandria, Egypt!</p>
+        </div>
+      <div class="video-container reveal"> 
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/Alex/RaasEL-Teen.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Alex/RaasElTin Palace/1.jpg" width="370px" onclick="openModal3();currentSlide3(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Alex/RaasElTin Palace/2.jpg"  width="370px" onclick="openModal3();currentSlide3(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Alex/RaasElTin Palace/3.jpg"  width="370px" onclick="openModal3();currentSlide3(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Alex/RaasElTin Palace/4.webp"  width="370px" onclick="openModal3();currentSlide3(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Alex/RaasElTin Palace/1.jpg" style="width:100%">
+        </div>
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Alex/RaasElTin Palace/2.jpg" style="width:100%">
+        </div>
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Alex/RaasElTin Palace/3.jpg" style="width:100%">
+        </div>
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Alex/RaasElTin Palace/4.webp" style="width:100%">
+        </div>
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> Raas ElTin Palace</p>
+        </div>
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Alex/RaasElTin Palace/1.jpg" width="150px" onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Alex/RaasElTin Palace/2.jpg"  width="150px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Alex/RaasElTin Palace/3.jpg"  width="150px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Alex/RaasElTin Palace/4.webp" width="150px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">43</div>
+    </div>
+    <!-- End Love -->
+  </div>
+</div>
+<!-- End  Content-->
+<hr class="last-goldhr">
+
+<!-- Start Testimonials Section -->
+<div class="testimonials" id="goldtestimonials">
+  <h2 class="main-title reveal"> Visitors Comments </h2>
+  <div class="container reveal">
+    <div class="box">
+      <img src="avatar/f3.jpg" alt="profile photo">
+      <h3> Helenjen </h3>
+      <span class="title"> The Catacombs of Kom El-Shoqafa </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        The Catacombs of Kom El-Shoqafa in Alexandria are truly a hidden gem. </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/m3.jpg" alt="profile photo">
+      <h3> Rachel </h3>
+      <span class="title">The Catacombs of Kom El-Shoqafa </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        
+      </div>
+      <p>
+        It's strange that I wasn't aware of this amazing place. It seems like an underground city holding secrets from ancient times.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/f4.jpg" alt="profile photo">
+      <h3> Emma </h3>
+      <span class="title">Rass El-Tin palace </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        
+      </div>
+      <p>
+        Ras El-Tin Palace is a unique architectural masterpiece that blends Islamic and Roman influences.
+      </p>
+    </div>
+    <div class="box">
+      <img src="avatar/m4.jpg" alt="profile photo">
+      <h3> Ahmed </h3>
+      <span class="title"> Mar Mina Monastery </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star empty"></i>
+      </div>
+      <p>
+        The best place in Alexandria full of spiritual life and joy. It must be visited at least once in a lifetime.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/m1.jpg" alt="profile photo">
+      <h3> George </h3>
+      <span class="title"> Mar Mina Monastery </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+      </div>
+      <p>
+        When I watched the video, I felt a lot of tranquility along with the beauty of the place. I felt like there was a unique charm emanating from the location.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/m2.jpg" alt="profile photo">
+      <h3> Ziad </h3>
+      <span class="title">Rass El-Tin palace</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+      </div>
+      <p>
+        The palace is incredibly magnificent; it's surprising that people aren't aware of it. It has become part of my plans when visiting Alexandria.
+      </p>
+    </div>
+  </div>
+</div>
+<!-- End Testimonials Section -->
+  </body>
+  <script src="javascript/main.js"></script>
+  
+  </html>

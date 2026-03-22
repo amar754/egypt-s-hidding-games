@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en" id=gold>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qena</title>
+        <!-- reset file -->
+        <link rel="stylesheet" href="css/reset.css">
+        <!-- Render All Elements Normally  -->
+          <link rel="stylesheet" href="css/normalize.css">
+        <!-- Font Awesome Icons -->
+          <!-- <link rel="stylesheet" href="css/all.min.css"> -->
+        <!-- css File -->
+        <!-- <link rel="stylesheet" href="css/Governorates.css"> -->
+       <link rel="stylesheet" href="css/Cities.css">
+
+        <!-- Font Awesome Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-..." crossorigin="anonymous">
+</head>
+<body>
+ 
+<!-- Start Header -->
+<header>
+  <div class="container">
+    <a>
+      <img class="logo" src="Logo/goldtransparent.png" alt="Logo" height="50px" >
+    </a>
+
+    <nav class="gold">
+      <i id="menu-icon" class="fa-solid fa-bars toggle-menu"></i>
+      <ul id="menu-list">
+        <li><a href="index.html" >Home</a></li> 
+
+         <!-- Start Mega Menu -->
+         
+         <li class="dropdown">
+          <a href="#" class="dropbtn">  Destinations <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="cairo.html">Cairo</a>
+            <a href="Giza.html">Giza</a>
+            <a href="Alex.html">Alexandria</a>
+            <a href="luxor.html">Luxor </a>
+            <a href="aswan.html">Aswan</a>
+            <a href="Hurghada1.html">Hurghada</a>
+            <a href="MarsaAlam.html">Marsa Alam</a>
+            <a href="sinai.html">sinai</a>
+            <a href="Fayoum.html">Fayoum</a>
+            <a href="Matrouh.html">Marsa Matrouh </a>
+            <a href="Beheira.html">Beheira </a>
+            <a href="Assiut.html">Assiut </a>
+            <a href="Sohag.html">Sohag </a>
+            <a href="NewValley.html">New valley</a>
+            <a href="minya.html">Minya </a>
+          </div>
+        </li>
+        <!-- End Mega Menu -->
+
+        <li><a class="active" href="#">Qena</a></li> 
+        <!-- Start Drop Menu -->
+        
+        <li class="dropdown">
+          <a href="#" class="dropbtn">  Places <i class="fa fa-caret-down"></i> </a>
+          <div class="dropdown-content">
+            <a href="#dandara">Dendera Temple</a>
+           <a href="#Michaels-monastery">St Michaels monastery</a>
+           <a href="#Prince-Youssef">Prince Youssef Palace</a>
+           </div>
+        </li>
+      </ul>
+    </nav>
+    <img src="photos/moon1.png" id="icon">
+  </div>
+</header>
+<!-- End Header -->
+
+<!--start landing-->
+<div id="Qena-landing" class="landing"  >
+    <div class="overlay">
+      <div class="text-landing">
+        <div class="content">
+            <h2>Qena </h2>
+            <p> 
+              Embark on an enchanting journey to Qena, an ancient Egyptian 
+              city situated along the Nile River. Discover impressive archaeological 
+              sites. Dive into local culture by exploring markets and traditional crafts. 
+              Cruise the Nile to take in stunning landscapes and indulge in delicious 
+              Egyptian cuisine. Experience the unique spirit of Qena through its local 
+              festivals and celebrations. Explore all that Qena offers for an exciting 
+              and memorable tourist adventure.              
+            </p>
+        </div>
+      </div> 
+    </div>
+  </div>
+  <!--End landing-->
+
+  <!--Start content-->
+<div class="Qena city" >
+  <div class="container">
+    <br id="dandara">
+    <h3 class="placee reveal">Dandara temple </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Explore the Dendera Temple where it opens the doors to an ancient world of secrets and beauty. 
+          Its walls adorned with hieroglyphs and vibrant reliefs tell the stories of the pharaohs in a stunning artistic style.
+          ,and the famous Dendera
+          Zodiac - an astronomical marvel. Witness the Temple
+          of Hathor,a masterpiece dedicated to the goddess of love. 
+          Wander through the Mammisi,a birthing house celebrating 
+          the divine birth of Horus.
+          Stand beside the Sacred Lake, a place of ancient rituals.Immerse yourself
+          in the rich history and artistic brilliance of the Dendera Temple Complex!</p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/Qena/dandara_video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Qena/dandara/دندره1.jpg" width="370px"  onclick="openModal1();currentSlide1(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Qena/dandara/دندره2.jpeg"  width="370px" onclick="openModal1();currentSlide1(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Qena/dandara/دندره3.jpeg"  width="370px" onclick="openModal1();currentSlide1(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Qena/dandara/دندره4.jpg"  width="370px" onclick="openModal1();currentSlide1(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal1" class="modal">
+      <span class="close cursor" onclick="closeModal1()">&times;</span>
+      <div class="modal-content">
+
+      <div class="mySlides1">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/Qena/dandara/دندره1.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/Qena/dandara/دندره2.jpeg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/Qena/dandara/دندره3.jpeg" style="width:100%">
+      </div>
+
+      <div class="mySlides1">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/Qena/dandara/دندره4.jpg" style="width:100%">
+      </div>
+
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides1(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides1(1)">&#10095;</a>
+
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption"> </p>
+      </div>
+
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/Qena/dandara/دندره1.jpg" width="150px" height="200px" onclick="currentSlide1(1)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/Qena/dandara/دندره2.jpeg"  width="150px" height="200px" onclick="currentSlide1(2)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/Qena/dandara/دندره3.jpeg"  width="150px" height="200px" onclick="currentSlide1(3)" >
+      </div>
+
+      <div class="column">
+        <img class="demo" src="photos/Qena/dandara/دندره4.jpg" width="150px" height="200px" onclick="currentSlide1(4)">
+      </div>
+    </div>
+    </div>
+
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">77</div>
+    </div>
+
+    <!-- End Love -->
+  
+
+
+    <br id="Michaels-monastery">
+    <h3 class="placee reveal"> St Michaels monastery</h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Discover the rich history and spiritual significance of the Monastery of Archangel Michael in Naqada, Egypt. This Coptic Orthodox monastery, situated in the Naqada desert near the city of Naqada, boasts ancient churches and fascinating historical columns. Visit the beautifully restored Church of Archangel Michael, experience a serene atmosphere of prayer and contemplation, and explore a modern church honoring the Virgin Mary. Immerse yourself in this unique blend of ancient heritage and natural beauty in the Egyptian desert.</p>
+      </div>
+      <div class="video-container">
+        <video autoplay controls muted loop class="bg-video">
+          <source src="videos/Qena/stMonastery.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Qena/St Michaels monastery/1.jpg" width="370px" height="300px" onclick="openModal2();currentSlide2(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Qena/St Michaels monastery/2.jpg"  width="370px" height="300px" onclick="openModal2();currentSlide2(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Qena/St Michaels monastery/3.jpg"  width="370px" height="300px" onclick="openModal2();currentSlide2(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Qena/St Michaels monastery/4.jpg"  width="370px" height="300px" onclick="openModal2();currentSlide2(4)" class="hover-shadow">
+      </div>
+    </div>
+  
+    <!-- The Modal/Lightbox -->
+    <div id="myModal2" class="modal">
+      <span class="close cursor" onclick="closeModal2()">&times;</span>
+      <div class="modal-content">
+  
+      <div class="mySlides2">
+        <div class="numbertext">1 / 4</div>
+        <img src="photos/Qena/St Michaels monastery/1.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">2 / 4</div>
+        <img src="photos/Qena/St Michaels monastery/2.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">3 / 4</div>
+        <img src="photos/Qena/St Michaels monastery/3.jpg" style="width:100%">
+      </div>
+  
+      <div class="mySlides2">
+        <div class="numbertext">4 / 4</div>
+        <img src="photos/Qena/St Michaels monastery/4.jpg" style="width:100%">
+      </div>
+  
+      <!-- Next/previous controls -->
+      <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+  
+      <!-- Caption text -->
+      <div class="caption-container">
+        <p id="caption"> </p>
+      </div>
+  
+      <!-- Thumbnail image controls -->
+      <div class="column">
+        <img class="demo" src="photos/Qena/St Michaels monastery/1.jpg" width="150px" height="200px" onclick="currentSlide2(1)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/Qena/St Michaels monastery/2.jpg"  width="150px" height="200px" onclick="currentSlide2(2)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/Qena/St Michaels monastery/3.jpg"  width="150px" height="200px" onclick="currentSlide2(3)" >
+      </div>
+  
+      <div class="column">
+        <img class="demo" src="photos/Qena/St Michaels monastery/4.jpg" width="150px" height="200px" onclick="currentSlide2(4)">
+      </div>
+    </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal">
+      <div class="heart-bg">
+        <div class="heart-icon"></div>
+      </div>
+      <div class="likes-amount">90</div>
+    </div>
+
+    <!-- End Love -->
+
+  
+
+
+
+    <br id="Prince-Youssef">
+    <h3 class="placee reveal">Prince Youssef Kamal Palace </h3>
+    <div class="place">
+      <div class="text-content reveal">
+        <p>Explore the captivating allure of Prince Youssef Kamal Palace in Qena, situated along the picturesque Nile River. This historic gem seamlessly integrates unique architectural beauty with the rich tapestry of local culture and lively festivities. Discover the stunning shrine dome and intricate architecture, immerse yourself in enlightening historical tours, partake in engaging cultural events, and unwind by the tranquil Nile waters. It's a must-visit destination that promises a memorable experience for history and culture enthusiasts seeking to delve into Egypt's heritage.</p>
+      </div>
+      <div class="video-container"> 
+        <video autoplay controls muted loop class="bg-video"> 
+          <source src="videos/Qena/palace3.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  
+    <!-- Images used to open the lightbox -->
+    <div class="row  gold-row">
+      <div class="column">
+        <img src="photos/Qena/Prince Youssef Kamal Palace/1.jpg" width="370px" height="300px" onclick="openModal3();currentSlide3(1)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Qena/Prince Youssef Kamal Palace/3.jpg"  width="370px" height="300px" onclick="openModal3();currentSlide3(2)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Qena/Prince Youssef Kamal Palace/6.jPG"  width="370px" height="300px" onclick="openModal3();currentSlide3(3)" class="hover-shadow">
+      </div>
+      <div class="column">
+        <img src="photos/Qena/Prince Youssef Kamal Palace/4.jpg"  width="370px" height="300px" onclick="openModal3();currentSlide3(4)" class="hover-shadow">
+      </div>
+    </div>
+
+    <!-- The Modal/Lightbox -->
+    <div id="myModal3" class="modal">
+      <span class="close cursor" onclick="closeModal3()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides3">
+          <div class="numbertext">1 / 4</div>
+          <img src="photos/Qena/Prince Youssef Kamal Palace/1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">2 / 4</div>
+          <img src="photos/Qena/Prince Youssef Kamal Palace/3.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">3 / 4</div>
+          <img src="photos/Qena/Prince Youssef Kamal Palace/6.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides3">
+          <div class="numbertext">4 / 4</div>
+          <img src="photos/Qena/Prince Youssef Kamal Palace/4.jpg" style="width:100%">
+        </div>
+
+        <!-- Next/previous controls -->
+        <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+
+        <!-- Caption text -->
+        <div class="caption-container">
+          <p id="caption"> </p>
+        </div>
+
+        <!-- Thumbnail image controls -->
+        <div class="column">
+          <img class="demo" src="photos/Qena/Prince Youssef Kamal Palace/1.jpg" width="150px" height="200px" onclick="currentSlide3(1)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Qena/Prince Youssef Kamal Palace/3.jpg"  width="150px" height="200px" onclick="currentSlide3(2)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Qena/Prince Youssef Kamal Palace/6.jpg"  width="150px" height="200px" onclick="currentSlide3(3)" >
+        </div>
+
+        <div class="column">
+          <img class="demo" src="photos/Qena/Prince Youssef Kamal Palace/4.jpg" width="150px" height="200px" onclick="currentSlide3(4)">
+        </div>
+      </div>
+    </div>
+    <!-- Start Love  -->
+    <div class="like-button reveal" id="like-button3">
+      <div class="heart-bg" id="heart-bg3">
+        <div class="heart-icon" id="heart-icon3"></div>
+      </div>
+      <div class="likes-amount" id="likes-amount3">43</div>
+    </div>
+    <!-- End Love -->
+  </div>
+</div>
+<!-- End  Content-->
+<hr class="last-goldhr">
+<!-- Start Testimonials Section -->
+<div class="testimonials" id="goldtestimonials">
+  <h2 class="main-title reveal"> Visitors Comments </h2>
+  <div class="container reveal">
+    <div class="box">
+      <img src="avatar/f3.jpg" alt="profile photo">
+      <h3> Helenjen </h3>
+      <span class="title"> St Michaels monastery </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        I felt a lot of tranquility and peace when I saw this monastery. The spiritual atmosphere is amazing.
+        </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/m3.jpg" alt="profile photo">
+      <h3> Rachel </h3>
+      <span class="title"> Dandara temple</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        
+      </div>
+      <p>
+        It's truly a marvel among the wonders of the pharaohs. The fact that its colors and the beauty of its columns and ceiling are still preserved is remarkable. I must include it in my future plans to visit.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/f1.jpg" alt="profile photo">
+      <h3> Mira </h3>
+      <span class="title">Prince Youssef Kamal Palace</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+      </div>
+      <p>
+        The palace possesses a beauty of its own, with its magnificent shrine dome and intricate architecture, along with the splendid Nile view next to it, creating a sense of peace.
+      </p>
+    </div>
+
+  
+    <div class="box">
+      <img src="avatar/m1.jpg" alt="profile photo">
+      <h3> George </h3>
+      <span class="title"> Dandara temple </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+       
+      </div>
+      <p>
+        Extremely interesting temple complex. Great to see original colours still preserved on parts of the interior.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="avatar/f4.jpg" alt="profile photo">
+      <h3> Emma </h3>
+      <span class="title"> St Michaels monastery </span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        
+      </div>
+      <p>
+        "What an amazing monastery! In addition to its spiritual atmosphere and peace, its unique beauty, it's also a magnificent historical site.
+      </p>
+    </div>
+    
+
+    <div class="box">
+      <img src="avatar/f5.jpg" alt="profile photo">
+      <h3> Ethar </h3>
+      <span class="title">Dandara temple</span>
+      <div class="rate">
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-solid fa-star filled"></i>
+        <i class="fa-regular fa-star-half-stroke half-filled"></i>
+        <i class="fa-regular fa-star empty"></i>
+      </div>
+      <p>
+        I am very pleased to learn about such an amazing place like the Dendera Temple.
+      </p>
+    </div>
+
+
+    
+
+  </div>
+</div>
+<!-- End Testimonials Section -->
+
+  </body>
+  <script src="javascript/main.js"> </script> 
+  </html>
